@@ -1,0 +1,1136 @@
+2025-07-30 09:07:38,837 - INFO - Test: Register Patient (Valid)
+2025-07-30 09:07:38,839 - INFO - Status Code: 400 (Expected: 201)
+2025-07-30 09:07:38,839 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 09:07:38,839 - INFO - Result: FAIL
+
+2025-07-30 09:07:38,852 - INFO - Test: Register Patient (Duplicate Email)
+2025-07-30 09:07:38,853 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 09:07:38,853 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 09:07:38,853 - INFO - Result: PASS
+
+2025-07-30 09:07:38,870 - INFO - Test: Register Patient (Invalid User Type)
+2025-07-30 09:07:38,870 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 09:07:38,870 - INFO - Response: {'user_type': ['"invalid" is not a valid choice.']}
+2025-07-30 09:07:38,871 - ERROR - Expected error message not found: Invalid user type
+2025-07-30 09:07:38,871 - INFO - Result: FAIL
+
+2025-07-30 09:07:38,888 - INFO - Test: Register Student (Valid)
+2025-07-30 09:07:38,888 - INFO - Status Code: 400 (Expected: 201)
+2025-07-30 09:07:38,889 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 09:07:38,889 - INFO - Result: FAIL
+
+2025-07-30 09:07:38,909 - INFO - Test: Register Doctor (Valid)
+2025-07-30 09:07:38,912 - INFO - Status Code: 400 (Expected: 201)
+2025-07-30 09:07:38,912 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 09:07:38,913 - INFO - Result: FAIL
+
+2025-07-30 09:07:40,913 - INFO - Test: Login Patient (Valid)
+2025-07-30 09:07:40,914 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 09:07:40,915 - INFO - Response: {'user': {'id': 1, 'email': 'patient@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1Mjg2MCwiaWF0IjoxNzUzODY2NDYwLCJqdGkiOiJmYTEwN2Q5OGM5MjU0MjBmYjY4OWFlYmVmNGE2NTRkNiIsInVzZXJfaWQiOiIxIn0.WnfgXdu2aLqxjRHaNF9wFsNCCyjkhXnnmopoXHEOVOs', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODY2NzYwLCJpYXQiOjE3NTM4NjY0NjAsImp0aSI6IjU5NWYyNGVjMGQ1YjQ3Mzg5ZTU3OGRhNjJlNDE1MDk0IiwidXNlcl9pZCI6IjEifQ.pc6knAXW-9e-vlloyOkG6kf1-QPYMnluMmHMlvB_IEw'}
+2025-07-30 09:07:40,916 - INFO - Result: PASS
+
+2025-07-30 09:07:40,935 - INFO - Test: Login Patient (Invalid Email)
+2025-07-30 09:07:40,935 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 09:07:40,936 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 09:07:40,936 - INFO - Result: PASS
+
+2025-07-30 09:07:43,076 - INFO - Test: Login Patient (Incorrect Password)
+2025-07-30 09:07:43,076 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 09:07:43,076 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 09:07:43,077 - INFO - Result: PASS
+
+2025-07-30 09:07:43,109 - INFO - Test: Get Patient Profile
+2025-07-30 09:07:43,109 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 09:07:43,110 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 09:07:43,112 - INFO - Result: FAIL
+
+2025-07-30 09:07:43,142 - INFO - Test: Update Patient Profile
+2025-07-30 09:07:43,145 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 09:07:43,149 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 09:07:43,149 - INFO - Result: FAIL
+
+2025-07-30 09:07:43,186 - INFO - Test: Get Student Profile
+2025-07-30 09:07:43,189 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 09:07:43,190 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 09:07:43,190 - INFO - Result: FAIL
+
+2025-07-30 09:07:43,223 - INFO - Test: Update Student Profile
+2025-07-30 09:07:43,226 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 09:07:43,229 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 09:07:43,229 - INFO - Result: FAIL
+
+2025-07-30 09:07:43,280 - INFO - Test: Get Doctor Profile
+2025-07-30 09:07:43,281 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 09:07:43,281 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 09:07:43,281 - INFO - Result: FAIL
+
+2025-07-30 09:07:43,309 - INFO - Test: Update Doctor Profile
+2025-07-30 09:07:43,310 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 09:07:43,310 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 09:07:43,311 - INFO - Result: FAIL
+
+2025-07-30 09:07:43,346 - INFO - Test: Logout Patient
+2025-07-30 09:07:43,366 - INFO - Status Code: 401 (Expected: 205)
+2025-07-30 09:07:43,367 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 09:07:43,368 - INFO - Result: FAIL
+
+2025-07-30 09:07:43,409 - INFO - Test: Logout with Invalid Token
+2025-07-30 09:07:43,409 - INFO - Status Code: 401 (Expected: 400)
+2025-07-30 09:07:43,412 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 09:07:43,412 - INFO - Result: FAIL
+
+2025-07-30 09:07:43,457 - INFO - Test: Delete Patient Account
+2025-07-30 09:07:43,459 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 09:07:43,468 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 09:07:43,469 - INFO - Result: FAIL
+
+2025-07-30 09:07:43,494 - INFO - Test: Delete Student Account
+2025-07-30 09:07:43,494 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 09:07:43,495 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 09:07:43,499 - INFO - Result: FAIL
+
+2025-07-30 09:07:43,539 - INFO - Test: Delete Doctor Account
+2025-07-30 09:07:43,539 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 09:07:43,542 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 09:07:43,552 - INFO - Result: FAIL
+
+2025-07-30 09:07:43,552 - INFO - Test Summary: 4/19 tests passed.
+2025-07-30 10:10:38,398 - ERROR - Database clear failed: 1045 (28000): Access denied for user 'dentalhealth_user'@'localhost' (using password: YES)
+2025-07-30 10:11:07,889 - ERROR - Database clear failed: 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`dentalhealth`.`accounts_patientprofile`, CONSTRAINT `accounts_patientprofile_user_id_eb39cbc4_fk_auth_user_id` FOREIGN KEY (`user_id`) REFERENCES `auth_user` (`id`))
+2025-07-30 10:11:09,782 - INFO - Test: Register Patient (Valid)
+2025-07-30 10:11:09,782 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:11:09,783 - INFO - Response: {'user': {'id': 4, 'email': 'patient_20250730101107@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NjY2OSwiaWF0IjoxNzUzODcwMjY5LCJqdGkiOiI2NDVkODYxNGIxNjE0MjE0Yjk4MDBiNmU1MTljZmZjYyIsInVzZXJfaWQiOiI0In0.MMpnRSPoKsvFUhJFKWcOMwwJI908CARNOFCwC7h76XI', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwNTY5LCJpYXQiOjE3NTM4NzAyNjksImp0aSI6IjNhYmMxZjViMTNmNzRkYjRiNGYwMjUyNzAxYjhkODQ5IiwidXNlcl9pZCI6IjQifQ.wAVaG8kyDwYwVRrfcLwdB0CxRuot42hIU0ucXaXc-kw'}
+2025-07-30 10:11:09,784 - INFO - Result: PASS
+
+2025-07-30 10:11:09,823 - INFO - Test: Register Patient (Duplicate Email)
+2025-07-30 10:11:09,823 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:11:09,823 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 10:11:09,823 - INFO - Result: PASS
+
+2025-07-30 10:11:09,874 - INFO - Test: Register Patient (Invalid User Type)
+2025-07-30 10:11:09,875 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:11:09,875 - INFO - Response: {'user_type': ['"invalid" is not a valid choice.']}
+2025-07-30 10:11:09,875 - INFO - Result: PASS
+
+2025-07-30 10:11:11,495 - INFO - Test: Register Student (Valid)
+2025-07-30 10:11:11,495 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:11:11,496 - INFO - Response: {'user': {'id': 5, 'email': 'student_20250730101107@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NjY3MSwiaWF0IjoxNzUzODcwMjcxLCJqdGkiOiJkYmU4YTlmNTFhYjY0ZTQ4YWJhOTZiODU4MmUyZTQ4NiIsInVzZXJfaWQiOiI1In0.vFjZGdjY3_y_EHCBRHwZAu74NDaFcDJO534aoYty5OI', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwNTcxLCJpYXQiOjE3NTM4NzAyNzEsImp0aSI6IjY3MWQ0ZTcyNjY1ZjQxZTQ4OTE1ZTIwMmZhY2RiODZhIiwidXNlcl9pZCI6IjUifQ.RWI_Tf2smSrP_Oi178ftZ2VgZ5XgKzXdmbU-NvwNKcA'}
+2025-07-30 10:11:11,496 - INFO - Result: PASS
+
+2025-07-30 10:11:13,204 - INFO - Test: Register Doctor (Valid)
+2025-07-30 10:11:13,205 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:11:13,205 - INFO - Response: {'user': {'id': 6, 'email': 'doctor_20250730101107@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NjY3MywiaWF0IjoxNzUzODcwMjczLCJqdGkiOiI2ZTE0MDExNmRlMGQ0ODRhOThiMGIyYjVkOTk3ZWJkNCIsInVzZXJfaWQiOiI2In0.X9mtmtnhFoH2xuFRM4GCR1wWeyi6exNhcUctJZnhhcU', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwNTczLCJpYXQiOjE3NTM4NzAyNzMsImp0aSI6IjZjZWZlODgwZWY4MjRlOWZiNmRkZjY3MDMxNmYxYzg1IiwidXNlcl9pZCI6IjYifQ.xy3FvQQUKNMInXOgl6JzbkU7Ti8HSwefhhkRrohzXSg'}
+2025-07-30 10:11:13,206 - INFO - Result: PASS
+
+2025-07-30 10:11:14,856 - INFO - Test: Login Patient (Valid)
+2025-07-30 10:11:14,856 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:11:14,857 - INFO - Response: {'user': {'id': 4, 'email': 'patient_20250730101107@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NjY3NCwiaWF0IjoxNzUzODcwMjc0LCJqdGkiOiJmYWFiMzIxMWQ0Zjg0NzQxODE5ZDUzZGE4MTkzOGFjYSIsInVzZXJfaWQiOiI0In0.Px85aIkfSUaca-44d3UyK81j-9Is6YpvI2BL7XkokVI', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwNTc0LCJpYXQiOjE3NTM4NzAyNzQsImp0aSI6IjIxMDMyNDUwMDdhMzRjMDVhOGFjMzVhNDYxOGZiZmIxIiwidXNlcl9pZCI6IjQifQ.vYbi-V-_VEduoLALjkh3mcl-jztE0wcD-v4sy9KP5SI'}
+2025-07-30 10:11:14,857 - INFO - Result: PASS
+
+2025-07-30 10:11:14,874 - INFO - Test: Login Patient (Invalid Email)
+2025-07-30 10:11:14,878 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:11:14,878 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:11:14,878 - INFO - Result: PASS
+
+2025-07-30 10:11:16,653 - INFO - Test: Login Patient (Incorrect Password)
+2025-07-30 10:11:16,654 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:11:16,655 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:11:16,655 - INFO - Result: PASS
+
+2025-07-30 10:11:16,677 - INFO - Test: Get Patient Profile
+2025-07-30 10:11:16,678 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:11:16,679 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:16,680 - INFO - Result: FAIL
+
+2025-07-30 10:11:16,712 - INFO - Test: Update Patient Profile
+2025-07-30 10:11:16,713 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:11:16,713 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:16,714 - INFO - Result: FAIL
+
+2025-07-30 10:11:16,748 - INFO - Test: Get Student Profile
+2025-07-30 10:11:16,753 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:11:16,753 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:16,753 - INFO - Result: FAIL
+
+2025-07-30 10:11:16,780 - INFO - Test: Update Student Profile
+2025-07-30 10:11:16,782 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:11:16,785 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:16,785 - INFO - Result: FAIL
+
+2025-07-30 10:11:16,810 - INFO - Test: Get Doctor Profile
+2025-07-30 10:11:16,810 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:11:16,810 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:16,819 - INFO - Result: FAIL
+
+2025-07-30 10:11:16,831 - INFO - Test: Update Doctor Profile
+2025-07-30 10:11:16,835 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:11:16,835 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:16,836 - INFO - Result: FAIL
+
+2025-07-30 10:11:16,856 - INFO - Test: Logout Patient
+2025-07-30 10:11:16,856 - INFO - Status Code: 401 (Expected: 205)
+2025-07-30 10:11:16,857 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:16,858 - INFO - Result: FAIL
+
+2025-07-30 10:11:16,888 - INFO - Test: Logout with Invalid Token
+2025-07-30 10:11:16,889 - INFO - Status Code: 401 (Expected: 400)
+2025-07-30 10:11:16,889 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:16,890 - INFO - Result: FAIL
+
+2025-07-30 10:11:16,915 - INFO - Test: Delete Patient Account
+2025-07-30 10:11:16,915 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:11:16,917 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:16,923 - INFO - Result: FAIL
+
+2025-07-30 10:11:16,940 - INFO - Test: Delete Student Account
+2025-07-30 10:11:16,943 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:11:16,943 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:16,945 - INFO - Result: FAIL
+
+2025-07-30 10:11:16,977 - INFO - Test: Delete Doctor Account
+2025-07-30 10:11:16,981 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:11:16,982 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:16,982 - INFO - Result: FAIL
+
+2025-07-30 10:11:16,988 - INFO - Test Summary: 8/19 tests passed.
+2025-07-30 10:11:47,105 - ERROR - Database clear failed: 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`dentalhealth`.`accounts_patientprofile`, CONSTRAINT `accounts_patientprofile_user_id_eb39cbc4_fk_auth_user_id` FOREIGN KEY (`user_id`) REFERENCES `auth_user` (`id`))
+2025-07-30 10:11:49,132 - INFO - Test: Register Patient (Valid)
+2025-07-30 10:11:49,132 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:11:49,133 - INFO - Response: {'user': {'id': 7, 'email': 'patient_20250730101147@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NjcwOSwiaWF0IjoxNzUzODcwMzA5LCJqdGkiOiIyYWVhZmZkY2E4NGU0NTNiYTcwYTAzNDE2YmU3OTViNCIsInVzZXJfaWQiOiI3In0.Azff61192hme2oGNj78A9kiPOw4AsCfIG-w_ZswnIqA', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwNjA5LCJpYXQiOjE3NTM4NzAzMDksImp0aSI6IjA4YzQyYjYzYTc1MTQ3NGI4NzFkNzRiNjQzMzgzZjA5IiwidXNlcl9pZCI6IjcifQ.a2S6se2uKW7bSXDZvjLk1oLqewxKcgt3z0O4ME0I5LI'}
+2025-07-30 10:11:49,134 - INFO - Result: PASS
+
+2025-07-30 10:11:49,185 - INFO - Test: Register Patient (Duplicate Email)
+2025-07-30 10:11:49,186 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:11:49,186 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 10:11:49,186 - INFO - Result: PASS
+
+2025-07-30 10:11:49,265 - INFO - Test: Register Patient (Invalid User Type)
+2025-07-30 10:11:49,268 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:11:49,271 - INFO - Response: {'user_type': ['"invalid" is not a valid choice.']}
+2025-07-30 10:11:49,272 - INFO - Result: PASS
+
+2025-07-30 10:11:51,309 - INFO - Test: Register Student (Valid)
+2025-07-30 10:11:51,310 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:11:51,311 - INFO - Response: {'user': {'id': 8, 'email': 'student_20250730101147@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NjcxMSwiaWF0IjoxNzUzODcwMzExLCJqdGkiOiJlNTRjZDE3OWZmNjA0MmFkYTg3NDg2ZmViM2JhYjE3MCIsInVzZXJfaWQiOiI4In0.5VZf3O66V195gzs0VXi_qmVlGVxPrw4tNo5AnHwKQU8', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwNjExLCJpYXQiOjE3NTM4NzAzMTEsImp0aSI6IjgzYWQ2MWVhNTRkMTQxMjFhOGY2ODQxNWE4ZDA4Y2YyIiwidXNlcl9pZCI6IjgifQ.tXoG3DnQJW9OdsWXkOeqvbwsC4qDjS1IfuAwW_7JDf4'}
+2025-07-30 10:11:51,312 - INFO - Result: PASS
+
+2025-07-30 10:11:53,200 - INFO - Test: Register Doctor (Valid)
+2025-07-30 10:11:53,200 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:11:53,201 - INFO - Response: {'user': {'id': 9, 'email': 'doctor_20250730101147@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NjcxMywiaWF0IjoxNzUzODcwMzEzLCJqdGkiOiIyMzVlM2E1MGQwZWE0NTU4OGM4Yjc2ZDA2ZDYwOTgxYSIsInVzZXJfaWQiOiI5In0.xKIaR-WeGccPx6NCr9dwwawH-_avr5xj1Coc35FN0Kk', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwNjEzLCJpYXQiOjE3NTM4NzAzMTMsImp0aSI6IjQ0OTU3YjAxMjI5NTRmOTc4MmRlMjhkOGU2ZTU4OGM4IiwidXNlcl9pZCI6IjkifQ.zNgEzxaxq2hqfOcMqDGwS00uz9xJMClqtd6B7gHhSI0'}
+2025-07-30 10:11:53,201 - INFO - Result: PASS
+
+2025-07-30 10:11:55,130 - INFO - Test: Login Patient (Valid)
+2025-07-30 10:11:55,131 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:11:55,131 - INFO - Response: {'user': {'id': 7, 'email': 'patient_20250730101147@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NjcxNSwiaWF0IjoxNzUzODcwMzE1LCJqdGkiOiJiOGEyYzA1ZGYxYTc0MWE1OTM0NWQzM2E3ZTI4ZWMzYyIsInVzZXJfaWQiOiI3In0.TZOGq-ZwTtUtvj9cHLTDrSpuqWkgfG5AFDeEcKA9G9o', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwNjE1LCJpYXQiOjE3NTM4NzAzMTUsImp0aSI6ImFkMjgxZmUwOTA2MDQzYjk5NGQxNTZjNTBhZTk0MjEyIiwidXNlcl9pZCI6IjcifQ.c7efLZ8fXs_o_qqdLo347Tr3kxiZgRdALmQjXCHTtNs'}
+2025-07-30 10:11:55,132 - INFO - Result: PASS
+
+2025-07-30 10:11:55,155 - INFO - Test: Login Patient (Invalid Email)
+2025-07-30 10:11:55,158 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:11:55,159 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:11:55,159 - INFO - Result: PASS
+
+2025-07-30 10:11:57,143 - INFO - Test: Login Patient (Incorrect Password)
+2025-07-30 10:11:57,144 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:11:57,144 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:11:57,145 - INFO - Result: PASS
+
+2025-07-30 10:11:57,152 - INFO - Test: Get Patient Profile
+2025-07-30 10:11:57,153 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:11:57,153 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:57,153 - INFO - Result: FAIL
+
+2025-07-30 10:11:57,162 - INFO - Test: Update Patient Profile
+2025-07-30 10:11:57,163 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:11:57,164 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:57,164 - INFO - Result: FAIL
+
+2025-07-30 10:11:57,171 - INFO - Test: Get Student Profile
+2025-07-30 10:11:57,175 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:11:57,175 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:57,176 - INFO - Result: FAIL
+
+2025-07-30 10:11:57,195 - INFO - Test: Update Student Profile
+2025-07-30 10:11:57,196 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:11:57,196 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:57,199 - INFO - Result: FAIL
+
+2025-07-30 10:11:57,223 - INFO - Test: Get Doctor Profile
+2025-07-30 10:11:57,224 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:11:57,224 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:57,228 - INFO - Result: FAIL
+
+2025-07-30 10:11:57,257 - INFO - Test: Update Doctor Profile
+2025-07-30 10:11:57,259 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:11:57,262 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:57,262 - INFO - Result: FAIL
+
+2025-07-30 10:11:57,311 - INFO - Test: Logout Patient
+2025-07-30 10:11:57,319 - INFO - Status Code: 401 (Expected: 205)
+2025-07-30 10:11:57,320 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:57,320 - INFO - Result: FAIL
+
+2025-07-30 10:11:57,355 - INFO - Test: Logout with Invalid Token
+2025-07-30 10:11:57,355 - INFO - Status Code: 401 (Expected: 400)
+2025-07-30 10:11:57,359 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:57,359 - INFO - Result: FAIL
+
+2025-07-30 10:11:57,374 - INFO - Test: Delete Patient Account
+2025-07-30 10:11:57,381 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:11:57,381 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:57,381 - INFO - Result: FAIL
+
+2025-07-30 10:11:57,416 - INFO - Test: Delete Student Account
+2025-07-30 10:11:57,416 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:11:57,417 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:57,417 - INFO - Result: FAIL
+
+2025-07-30 10:11:57,466 - INFO - Test: Delete Doctor Account
+2025-07-30 10:11:57,470 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:11:57,472 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:11:57,476 - INFO - Result: FAIL
+
+2025-07-30 10:11:57,483 - INFO - Test Summary: 8/19 tests passed.
+2025-07-30 10:16:56,193 - ERROR - Database clear failed: 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`dentalhealth`.`token_blacklist_outstandingtoken`, CONSTRAINT `token_blacklist_outs_user_id_83bc629a_fk_auth_user` FOREIGN KEY (`user_id`) REFERENCES `auth_user` (`id`))
+2025-07-30 10:16:57,642 - INFO - Test: Register Patient (Valid)
+2025-07-30 10:16:57,643 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:16:57,644 - INFO - Response: {'user': {'id': 10, 'email': 'patient_20250730101656@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzAxNywiaWF0IjoxNzUzODcwNjE3LCJqdGkiOiIyZTYzMzIyNDEyYjM0ZmM4YmI5MTYwYjJjMDRmZDVkMyIsInVzZXJfaWQiOiIxMCJ9.Vfamggo4O1PlYYfIqfeMm7EDrbydWpTkRfulrPev1jE', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwOTE3LCJpYXQiOjE3NTM4NzA2MTcsImp0aSI6IjFlZWVjMWY1YWI0YTRkNThiN2FlYjI5ZWExYjcyYmIxIiwidXNlcl9pZCI6IjEwIn0.XZpr_DvIxjmq-C4BjzF-EEAxLBQseppDn3WEQMbdPVc'}
+2025-07-30 10:16:57,644 - INFO - Result: PASS
+
+2025-07-30 10:16:57,662 - INFO - Test: Register Patient (Duplicate Email)
+2025-07-30 10:16:57,664 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:16:57,665 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 10:16:57,665 - INFO - Result: PASS
+
+2025-07-30 10:16:57,691 - INFO - Test: Register Patient (Invalid User Type)
+2025-07-30 10:16:57,692 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:16:57,692 - INFO - Response: {'user_type': ['"invalid" is not a valid choice.']}
+2025-07-30 10:16:57,692 - INFO - Result: PASS
+
+2025-07-30 10:16:59,366 - INFO - Test: Register Student (Valid)
+2025-07-30 10:16:59,367 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:16:59,368 - INFO - Response: {'user': {'id': 11, 'email': 'student_20250730101656@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzAxOSwiaWF0IjoxNzUzODcwNjE5LCJqdGkiOiJkMzUxN2E4OTM5NzE0YmFmYTBiNjQ2MDIxYmVmMDRiZiIsInVzZXJfaWQiOiIxMSJ9.KAspKutowzllpHKPCOInHL69hkiWNNfBjbQ0uONSf_M', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwOTE5LCJpYXQiOjE3NTM4NzA2MTksImp0aSI6IjQwZjFhY2I4ZTUxMTQ4YzRiYjcyODI5MTBlYWQxZjcwIiwidXNlcl9pZCI6IjExIn0.-frjCO9426EeiuTZQdY3nssKflEXw4jjzzGc24MfPZk'}
+2025-07-30 10:16:59,368 - INFO - Result: PASS
+
+2025-07-30 10:17:01,180 - INFO - Test: Register Doctor (Valid)
+2025-07-30 10:17:01,181 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:17:01,182 - INFO - Response: {'user': {'id': 12, 'email': 'doctor_20250730101656@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzAyMSwiaWF0IjoxNzUzODcwNjIxLCJqdGkiOiJkZTI0Y2E0OWMxODY0YjMwOGU3MWUyYTQzY2I1NWQyOSIsInVzZXJfaWQiOiIxMiJ9.gRghQju1cTVSbWzE-BYMD1GkrSsKilGiawDENPpJnq0', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwOTIxLCJpYXQiOjE3NTM4NzA2MjEsImp0aSI6IjU2ZTViYWM0MjAzZDQxNjNiZWMyZTUzNzM0NjQ1Yjc3IiwidXNlcl9pZCI6IjEyIn0.ZSbkNfabrjryICyim8NhF_RH6S6-AGTs6WYgRhkopXA'}
+2025-07-30 10:17:01,185 - INFO - Result: PASS
+
+2025-07-30 10:17:02,866 - INFO - Test: Login Patient (Valid)
+2025-07-30 10:17:02,866 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:17:02,867 - INFO - Response: {'user': {'id': 10, 'email': 'patient_20250730101656@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzAyMiwiaWF0IjoxNzUzODcwNjIyLCJqdGkiOiIzMWRkZjdjNDQzYTk0YzE4YmQyYmNiODAwZmRjZTkyZCIsInVzZXJfaWQiOiIxMCJ9.JA8CUpuyaVWHbiULLbcxv4RxR7f_4qySasveqI59FjQ', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwOTIyLCJpYXQiOjE3NTM4NzA2MjIsImp0aSI6ImI0ZTM4ZGU3M2E4MTQ1NmE4YzY5NWM4YWM5NmJhYmVmIiwidXNlcl9pZCI6IjEwIn0.305C46xXiipDGV3zzht_0ICiCMCOL4nlK4rRE3AKUww'}
+2025-07-30 10:17:02,867 - INFO - Result: PASS
+
+2025-07-30 10:17:04,458 - INFO - Test: Login Student (Valid)
+2025-07-30 10:17:04,459 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:17:04,460 - INFO - Response: {'user': {'id': 11, 'email': 'student_20250730101656@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzAyNCwiaWF0IjoxNzUzODcwNjI0LCJqdGkiOiI4YTI1NjI5ZDMzMDI0Y2EzOTEzNGIyYTE5YTAxNzZiOSIsInVzZXJfaWQiOiIxMSJ9.K_sb8srrEUC1-DHMLBuiUir18xi-yFCg4e9i1JEqkZA', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwOTI0LCJpYXQiOjE3NTM4NzA2MjQsImp0aSI6IjEyYTU2OGZjMTI4ODRkYTRhMDhkZmJiMTVmNzVkYzQ1IiwidXNlcl9pZCI6IjExIn0.nrZzVzRDZsXJ4jle7pWk-NWzw1c-VnubYNhIO31aHd4'}
+2025-07-30 10:17:04,461 - INFO - Result: PASS
+
+2025-07-30 10:17:06,067 - INFO - Test: Login Doctor (Valid)
+2025-07-30 10:17:06,067 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:17:06,068 - INFO - Response: {'user': {'id': 12, 'email': 'doctor_20250730101656@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzAyNiwiaWF0IjoxNzUzODcwNjI2LCJqdGkiOiIyMDFjZDFjYTcwYzA0YTYyOGQ2OTBlN2FiNzc5NmZlZSIsInVzZXJfaWQiOiIxMiJ9.EKS_PW7dILsgRm0hqtOYEjjTXQuPOQIhNeyb7Yqc8yc', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcwOTI2LCJpYXQiOjE3NTM4NzA2MjYsImp0aSI6IjY3ODIwYzAxOTllMDQxMDI4MDk0MzFiMzFlMTJkNWZhIiwidXNlcl9pZCI6IjEyIn0.XthNuwaRoK_SRHA4OmvsOkhiv9yQeBpmqmyCgxsmW4w'}
+2025-07-30 10:17:06,068 - INFO - Result: PASS
+
+2025-07-30 10:17:06,080 - INFO - Test: Login Patient (Invalid Email)
+2025-07-30 10:17:06,081 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:17:06,082 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:17:06,082 - INFO - Result: PASS
+
+2025-07-30 10:17:07,466 - INFO - Test: Login Patient (Incorrect Password)
+2025-07-30 10:17:07,467 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:17:07,468 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:17:07,468 - INFO - Result: PASS
+
+2025-07-30 10:17:07,481 - INFO - Test: Get Patient Profile
+2025-07-30 10:17:07,481 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:17:07,482 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:17:07,482 - INFO - Result: FAIL
+
+2025-07-30 10:17:07,495 - INFO - Test: Update Patient Profile
+2025-07-30 10:17:07,495 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:17:07,495 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:17:07,496 - INFO - Result: FAIL
+
+2025-07-30 10:17:07,513 - INFO - Test: Get Student Profile
+2025-07-30 10:17:07,514 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:17:07,515 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:17:07,516 - INFO - Result: FAIL
+
+2025-07-30 10:17:07,540 - INFO - Test: Update Student Profile
+2025-07-30 10:17:07,540 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:17:07,540 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:17:07,540 - INFO - Result: FAIL
+
+2025-07-30 10:17:07,569 - INFO - Test: Get Doctor Profile
+2025-07-30 10:17:07,574 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:17:07,574 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:17:07,574 - INFO - Result: FAIL
+
+2025-07-30 10:17:07,594 - INFO - Test: Update Doctor Profile
+2025-07-30 10:17:07,594 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:17:07,595 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:17:07,595 - INFO - Result: FAIL
+
+2025-07-30 10:17:07,615 - INFO - Test: Logout Patient
+2025-07-30 10:17:07,621 - INFO - Status Code: 401 (Expected: 205)
+2025-07-30 10:17:07,622 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:17:07,622 - INFO - Result: FAIL
+
+2025-07-30 10:17:07,651 - INFO - Test: Logout with Invalid Token
+2025-07-30 10:17:07,656 - INFO - Status Code: 401 (Expected: 400)
+2025-07-30 10:17:07,659 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:17:07,659 - INFO - Result: FAIL
+
+2025-07-30 10:17:07,692 - INFO - Test: Delete Patient Account
+2025-07-30 10:17:07,694 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:17:07,694 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:17:07,696 - INFO - Result: FAIL
+
+2025-07-30 10:17:07,733 - INFO - Test: Delete Student Account
+2025-07-30 10:17:07,735 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:17:07,735 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:17:07,736 - INFO - Result: FAIL
+
+2025-07-30 10:17:07,762 - INFO - Test: Delete Doctor Account
+2025-07-30 10:17:07,772 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:17:07,772 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:17:07,772 - INFO - Result: FAIL
+
+2025-07-30 10:17:07,773 - INFO - Test Summary: 10/21 tests passed.
+2025-07-30 10:19:21,959 - ERROR - Database clear failed: 1451 (23000): Cannot delete or update a parent row: a foreign key constraint fails (`dentalhealth`.`token_blacklist_outstandingtoken`, CONSTRAINT `token_blacklist_outs_user_id_83bc629a_fk_auth_user` FOREIGN KEY (`user_id`) REFERENCES `auth_user` (`id`))
+2025-07-30 10:19:24,247 - INFO - Test: Register Patient (Valid)
+2025-07-30 10:19:24,249 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:19:24,249 - INFO - Response: {'user': {'id': 13, 'email': 'patient_20250730101921@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzE2NCwiaWF0IjoxNzUzODcwNzY0LCJqdGkiOiJjYzU2MzZhN2MzNDg0ZTNmOTRlNTM5Y2FkMTdhZDIyYSIsInVzZXJfaWQiOiIxMyJ9.qcCc5sFNVFdT_P4KUboWh8czGtZVN_H9bhdUoPf8zDc', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxMDY0LCJpYXQiOjE3NTM4NzA3NjQsImp0aSI6ImE2ZjMzYTRkZDY3MDRiZDI5MDE3NmRlYTVlNTIyY2QzIiwidXNlcl9pZCI6IjEzIn0.s4jU8sxG14hTkGV7w5P3Xn9yfmiXVRwU2U4XIkvnrdk'}
+2025-07-30 10:19:24,250 - INFO - Result: PASS
+
+2025-07-30 10:19:24,292 - INFO - Test: Register Patient (Duplicate Email)
+2025-07-30 10:19:24,293 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:19:24,293 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 10:19:24,293 - INFO - Result: PASS
+
+2025-07-30 10:19:24,344 - INFO - Test: Register Patient (Invalid User Type)
+2025-07-30 10:19:24,345 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:19:24,346 - INFO - Response: {'user_type': ['"invalid" is not a valid choice.']}
+2025-07-30 10:19:24,346 - INFO - Result: PASS
+
+2025-07-30 10:19:26,797 - INFO - Test: Register Student (Valid)
+2025-07-30 10:19:26,798 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:19:26,799 - INFO - Response: {'user': {'id': 14, 'email': 'student_20250730101921@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzE2NiwiaWF0IjoxNzUzODcwNzY2LCJqdGkiOiIyMjU3MDcwYmYzYzE0ZTNmYmU3OWM4OWMwNTk5YTBlOSIsInVzZXJfaWQiOiIxNCJ9.u1_CQzhro_xc0SAp4D6BLXl58rMlhwj6kcfO-CYFJPI', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxMDY2LCJpYXQiOjE3NTM4NzA3NjYsImp0aSI6Ijc2OGY3MzQ1ZGVkYjQ0MTk4YmVjNWM0ZDdmZDg2NjI4IiwidXNlcl9pZCI6IjE0In0.aS0DOmescOfCuTyMQ7ayhhf5hnk6bijioQd_AhGRXM0'}
+2025-07-30 10:19:26,799 - INFO - Result: PASS
+
+2025-07-30 10:19:29,075 - INFO - Test: Register Doctor (Valid)
+2025-07-30 10:19:29,077 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:19:29,078 - INFO - Response: {'user': {'id': 15, 'email': 'doctor_20250730101921@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzE2OSwiaWF0IjoxNzUzODcwNzY5LCJqdGkiOiI4ODAyN2UxMDhhZDk0YWIzYTM2OTJmNGYwYzU5Y2RkNSIsInVzZXJfaWQiOiIxNSJ9.lo6NJBcW_SnkRvURsltB4P4sAgM0xOVzek0mfiT8FLo', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxMDY5LCJpYXQiOjE3NTM4NzA3NjksImp0aSI6Ijg2Y2E4ZjBiNzVjODRlYzRiZDYzZmM4ODI1NjViMDI5IiwidXNlcl9pZCI6IjE1In0.OQUspfxo5-ECEhdkqkj4e-sUPaVve2tt8sz7-XWWZmg'}
+2025-07-30 10:19:29,078 - INFO - Result: PASS
+
+2025-07-30 10:19:31,450 - INFO - Test: Login Patient (Valid)
+2025-07-30 10:19:31,458 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:19:31,459 - INFO - Response: {'user': {'id': 13, 'email': 'patient_20250730101921@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzE3MSwiaWF0IjoxNzUzODcwNzcxLCJqdGkiOiIyMzI0MTZmODIwODM0N2UzOGYxMzkxNjI5MTI5OTc2YiIsInVzZXJfaWQiOiIxMyJ9.sozeyEGUAjE8V9G4BzffVQtewMCOxokoIaCd4TlFuQs', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxMDcxLCJpYXQiOjE3NTM4NzA3NzEsImp0aSI6IjIwY2MwMjg5MGNhODQ0NmE4ZGE3NzI3M2I2ZjhiNGIwIiwidXNlcl9pZCI6IjEzIn0.17cZ2-Leqny0aVRZlD69NT6L4Kee_DGtT7gaodQigrY'}
+2025-07-30 10:19:31,463 - INFO - Result: PASS
+
+2025-07-30 10:19:33,327 - INFO - Test: Login Student (Valid)
+2025-07-30 10:19:33,328 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:19:33,328 - INFO - Response: {'user': {'id': 14, 'email': 'student_20250730101921@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzE3MywiaWF0IjoxNzUzODcwNzczLCJqdGkiOiI1ZjU3MWZlMTRjNGM0Yjg3ODM2ZDhmNmYwY2FjNGI2NCIsInVzZXJfaWQiOiIxNCJ9.GMSRQVbCh2J2YJJhzmIW0GKyvd7BZi3P3LwL37K0RnI', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxMDczLCJpYXQiOjE3NTM4NzA3NzMsImp0aSI6ImQ1NWQyN2FkOGJiMDQ5NDU5ZmZiZGVkMWYwNmI3OTY5IiwidXNlcl9pZCI6IjE0In0.ve-kRI-G5Y4vZ2mHlGFN_ka99PaCJocod_qdK3WP9rU'}
+2025-07-30 10:19:33,329 - INFO - Result: PASS
+
+2025-07-30 10:19:35,027 - INFO - Test: Login Doctor (Valid)
+2025-07-30 10:19:35,028 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:19:35,029 - INFO - Response: {'user': {'id': 15, 'email': 'doctor_20250730101921@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzE3NSwiaWF0IjoxNzUzODcwNzc1LCJqdGkiOiJmMmE4MzhmMDJmMGM0N2NmYmIxMTRkNjA5NmY0M2VmYiIsInVzZXJfaWQiOiIxNSJ9.VrUYqkw-VaIsGCEjDTbYzArKIggeMu8UdnxohM0mlK0', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxMDc1LCJpYXQiOjE3NTM4NzA3NzUsImp0aSI6Ijc5NDE3ZGIwNWIzMjRiNTRhYzYyYWZmNWMzMTI4ZGEyIiwidXNlcl9pZCI6IjE1In0.iZF1Ve8bRy1SJR77ijINgBJZgSgMZM7flEUiy_MdS0o'}
+2025-07-30 10:19:35,030 - INFO - Result: PASS
+
+2025-07-30 10:19:35,055 - INFO - Test: Login Patient (Invalid Email)
+2025-07-30 10:19:35,056 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:19:35,056 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:19:35,057 - INFO - Result: PASS
+
+2025-07-30 10:19:36,891 - INFO - Test: Login Patient (Incorrect Password)
+2025-07-30 10:19:36,892 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:19:36,893 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:19:36,894 - INFO - Result: PASS
+
+2025-07-30 10:19:36,907 - INFO - Test: Get Patient Profile
+2025-07-30 10:19:36,908 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:19:36,908 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:19:36,915 - INFO - Result: FAIL
+
+2025-07-30 10:19:36,940 - INFO - Test: Update Patient Profile
+2025-07-30 10:19:36,941 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:19:36,943 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:19:36,949 - INFO - Result: FAIL
+
+2025-07-30 10:19:36,972 - INFO - Test: Get Student Profile
+2025-07-30 10:19:36,975 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:19:36,976 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:19:36,976 - INFO - Result: FAIL
+
+2025-07-30 10:19:37,013 - INFO - Test: Update Student Profile
+2025-07-30 10:19:37,016 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:19:37,019 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:19:37,019 - INFO - Result: FAIL
+
+2025-07-30 10:19:37,060 - INFO - Test: Get Doctor Profile
+2025-07-30 10:19:37,067 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:19:37,068 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:19:37,068 - INFO - Result: FAIL
+
+2025-07-30 10:19:37,089 - INFO - Test: Update Doctor Profile
+2025-07-30 10:19:37,093 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:19:37,095 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:19:37,108 - INFO - Result: FAIL
+
+2025-07-30 10:19:37,151 - INFO - Test: Logout Patient
+2025-07-30 10:19:37,151 - INFO - Status Code: 401 (Expected: 205)
+2025-07-30 10:19:37,152 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:19:37,155 - INFO - Result: FAIL
+
+2025-07-30 10:19:37,190 - INFO - Test: Logout with Invalid Token
+2025-07-30 10:19:37,190 - INFO - Status Code: 401 (Expected: 400)
+2025-07-30 10:19:37,190 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:19:37,191 - INFO - Result: FAIL
+
+2025-07-30 10:19:37,219 - INFO - Test: Delete Patient Account
+2025-07-30 10:19:37,219 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:19:37,222 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:19:37,222 - INFO - Result: FAIL
+
+2025-07-30 10:19:37,255 - INFO - Test: Delete Student Account
+2025-07-30 10:19:37,255 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:19:37,256 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:19:37,257 - INFO - Result: FAIL
+
+2025-07-30 10:19:37,293 - INFO - Test: Delete Doctor Account
+2025-07-30 10:19:37,293 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:19:37,294 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:19:37,295 - INFO - Result: FAIL
+
+2025-07-30 10:19:37,296 - INFO - Test Summary: 10/21 tests passed.
+2025-07-30 10:30:16,454 - ERROR - Database clear failed: 1146 (42S02): Table 'dentalhealth.token_blacklist_blackedtoken' doesn't exist
+2025-07-30 10:30:18,163 - INFO - Test: Register Patient (Valid)
+2025-07-30 10:30:18,165 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:30:18,165 - INFO - Response: {'user': {'id': 16, 'email': 'patient_20250730103016@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzgxOCwiaWF0IjoxNzUzODcxNDE4LCJqdGkiOiJiMjFkMDJjMzcwMGI0ZjRmOWRiMTcxOTBiNjI0YTA1MyIsInVzZXJfaWQiOiIxNiJ9.e0ip5yTE_OeM6XDrNZ1cpXbitvFI8nZXKEfl5oscyj8', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzE4LCJpYXQiOjE3NTM4NzE0MTgsImp0aSI6IjRmNjkxMjM4OWJkOTQzM2Y5NjgzNDE4NDczODZhMzllIiwidXNlcl9pZCI6IjE2In0.eeDaqNiCIzberSl1JSKNPybOh0hhK632y6HEUSZIfGc'}
+2025-07-30 10:30:18,166 - INFO - Result: PASS
+
+2025-07-30 10:30:18,182 - INFO - Test: Register Patient (Duplicate Email)
+2025-07-30 10:30:18,183 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:30:18,183 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 10:30:18,184 - INFO - Result: PASS
+
+2025-07-30 10:30:18,213 - INFO - Test: Register Patient (Invalid User Type)
+2025-07-30 10:30:18,214 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:30:18,214 - INFO - Response: {'user_type': ['"invalid" is not a valid choice.']}
+2025-07-30 10:30:18,215 - INFO - Result: PASS
+
+2025-07-30 10:30:20,119 - INFO - Test: Register Student (Valid)
+2025-07-30 10:30:20,122 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:30:20,124 - INFO - Response: {'user': {'id': 17, 'email': 'student_20250730103016@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzgyMCwiaWF0IjoxNzUzODcxNDIwLCJqdGkiOiI1YzYyMzI1MTE2M2Y0OTljYjVkMTJhMWNiMjRjNmZlNCIsInVzZXJfaWQiOiIxNyJ9.jLa5DfWSWPJQHl1isf3eG6mg6_JOe7zfJX9yF8sLj5k', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzIwLCJpYXQiOjE3NTM4NzE0MjAsImp0aSI6IjZjNmIwOWY3NTRiNDRiMzVhNThlNmQ4MTU0MTVlZTcyIiwidXNlcl9pZCI6IjE3In0.TradD1JH9u2gfNrp5YTQ1cKCUga5DZeezLen0CKDx8Y'}
+2025-07-30 10:30:20,126 - INFO - Result: PASS
+
+2025-07-30 10:30:21,904 - INFO - Test: Register Doctor (Valid)
+2025-07-30 10:30:21,905 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:30:21,906 - INFO - Response: {'user': {'id': 18, 'email': 'doctor_20250730103016@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzgyMSwiaWF0IjoxNzUzODcxNDIxLCJqdGkiOiJhZGZhYjAwMmI4YjI0YWUzYWRiMWJkYmY2Yjk4Yzk2NSIsInVzZXJfaWQiOiIxOCJ9.ahZlkmt3tfoxpbO-_4-sz55QP_LgF3_Pqo5BNmUUsmo', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzIxLCJpYXQiOjE3NTM4NzE0MjEsImp0aSI6IjgyMTRjYzRhM2JmYjQyM2I5NDRlZWUzMTc0ZjI1MmY2IiwidXNlcl9pZCI6IjE4In0.2wQnbmqcu1QTN-qpV6cmEJPaFgZshrh1PzV7JpvTTnk'}
+2025-07-30 10:30:21,906 - INFO - Result: PASS
+
+2025-07-30 10:30:23,843 - INFO - Login request for patient_20250730103016@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730103016@example.com', 'password': 'securepassword123'}
+2025-07-30 10:30:23,845 - INFO - Test: Login Patient (Valid)
+2025-07-30 10:30:23,846 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:30:23,848 - INFO - Response: {'user': {'id': 16, 'email': 'patient_20250730103016@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzgyMywiaWF0IjoxNzUzODcxNDIzLCJqdGkiOiJlNmJkNDY2MDQ4ZGU0ZDZjYTM3MGNiNmU0NGE5MjNmOCIsInVzZXJfaWQiOiIxNiJ9.qTBjnlTnXrEpyZSqh7isYLVJiSrEWN1sqHqNnBpAOgA', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzIzLCJpYXQiOjE3NTM4NzE0MjMsImp0aSI6Ijg2NzlkNTk5ZmEyYzQwNWY5NmRlODBhMTBiOGU2NjViIiwidXNlcl9pZCI6IjE2In0.L9S3HRCpWN2xQKX6yOCerdI3qjRUBQAL4eakcIOaQoA'}
+2025-07-30 10:30:23,848 - INFO - Result: PASS
+
+2025-07-30 10:30:25,568 - INFO - Login request for student_20250730103016@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'student_20250730103016@example.com', 'password': 'securepassword123'}
+2025-07-30 10:30:25,570 - INFO - Test: Login Student (Valid)
+2025-07-30 10:30:25,572 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:30:25,572 - INFO - Response: {'user': {'id': 17, 'email': 'student_20250730103016@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzgyNSwiaWF0IjoxNzUzODcxNDI1LCJqdGkiOiJiMjcxYTg3NDZjYWI0ZmExYjk1NjVjNWNiOTQwNDI2MiIsInVzZXJfaWQiOiIxNyJ9.EAlj8j-gPDGeDn--hCPSDI_ncYB61-46_17usJpo1UI', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzI1LCJpYXQiOjE3NTM4NzE0MjUsImp0aSI6IjZmMWRkN2NiZTQwOTRjMzFhYTYyZTZkOWQ0OGY1Nzk5IiwidXNlcl9pZCI6IjE3In0.pLuWeKw5GSkjkUyf3F72DX9Nxjt-zxuzFlVV9hF-h2U'}
+2025-07-30 10:30:25,573 - INFO - Result: PASS
+
+2025-07-30 10:30:27,435 - INFO - Login request for doctor_20250730103016@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'doctor_20250730103016@example.com', 'password': 'securepassword123'}
+2025-07-30 10:30:27,436 - INFO - Test: Login Doctor (Valid)
+2025-07-30 10:30:27,437 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:30:27,437 - INFO - Response: {'user': {'id': 18, 'email': 'doctor_20250730103016@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzgyNywiaWF0IjoxNzUzODcxNDI3LCJqdGkiOiI3YTcwNWYzMzY1YzQ0OGMxOTFkYWRkN2RlMzdhZmMxNCIsInVzZXJfaWQiOiIxOCJ9.HgcJ29dFfR3hiGBZpiNeapaaBLs6Ksg2jzhSz0P_9C8', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzI3LCJpYXQiOjE3NTM4NzE0MjcsImp0aSI6IjZiM2RiZmYwNmVlMzQyMzg5MzdmYzZmMWFiZTUyZDE5IiwidXNlcl9pZCI6IjE4In0.5YF6tICNI1o9IcGkNBQhjY5BeqdfTsocf7pUFZ1Yq6Q'}
+2025-07-30 10:30:27,438 - INFO - Result: PASS
+
+2025-07-30 10:30:27,449 - INFO - Login request for nonexistent_20250730103016@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'nonexistent_20250730103016@example.com', 'password': 'securepassword123'}
+2025-07-30 10:30:27,453 - INFO - Test: Login Patient (Invalid Email)
+2025-07-30 10:30:27,453 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:30:27,453 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:30:27,454 - INFO - Result: PASS
+
+2025-07-30 10:30:29,471 - INFO - Login request for patient_20250730103016@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730103016@example.com', 'password': 'wrongpassword'}
+2025-07-30 10:30:29,473 - INFO - Test: Login Patient (Incorrect Password)
+2025-07-30 10:30:29,474 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:30:29,475 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:30:29,475 - INFO - Result: PASS
+
+2025-07-30 10:30:29,476 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzIzLCJpYXQiOjE3NTM4NzE0MjMsImp0aSI6Ijg2NzlkNTk5ZmEyYzQwNWY5NmRlODBhMTBiOGU2NjViIiwidXNlcl9pZCI6IjE2In0.L9S3HRCpWN2xQKX6yOCerdI3qjRUBQAL4eakcIOaQoA'}
+2025-07-30 10:30:29,487 - INFO - Test: Get Patient Profile
+2025-07-30 10:30:29,487 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:30:29,488 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:30:29,488 - INFO - Result: FAIL
+
+2025-07-30 10:30:29,488 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzIzLCJpYXQiOjE3NTM4NzE0MjMsImp0aSI6Ijg2NzlkNTk5ZmEyYzQwNWY5NmRlODBhMTBiOGU2NjViIiwidXNlcl9pZCI6IjE2In0.L9S3HRCpWN2xQKX6yOCerdI3qjRUBQAL4eakcIOaQoA'}, Data={'phone': '9876543210', 'gender': 'male'}
+2025-07-30 10:30:29,499 - INFO - Test: Update Patient Profile
+2025-07-30 10:30:29,501 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:30:29,501 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:30:29,502 - INFO - Result: FAIL
+
+2025-07-30 10:30:29,502 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzI1LCJpYXQiOjE3NTM4NzE0MjUsImp0aSI6IjZmMWRkN2NiZTQwOTRjMzFhYTYyZTZkOWQ0OGY1Nzk5IiwidXNlcl9pZCI6IjE3In0.pLuWeKw5GSkjkUyf3F72DX9Nxjt-zxuzFlVV9hF-h2U'}
+2025-07-30 10:30:29,520 - INFO - Test: Get Student Profile
+2025-07-30 10:30:29,521 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:30:29,521 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:30:29,521 - INFO - Result: FAIL
+
+2025-07-30 10:30:29,522 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzI1LCJpYXQiOjE3NTM4NzE0MjUsImp0aSI6IjZmMWRkN2NiZTQwOTRjMzFhYTYyZTZkOWQ0OGY1Nzk5IiwidXNlcl9pZCI6IjE3In0.pLuWeKw5GSkjkUyf3F72DX9Nxjt-zxuzFlVV9hF-h2U'}, Data={'phone': '5432109876', 'specialty': 'orthodontics'}
+2025-07-30 10:30:29,530 - INFO - Test: Update Student Profile
+2025-07-30 10:30:29,532 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:30:29,532 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:30:29,538 - INFO - Result: FAIL
+
+2025-07-30 10:30:29,539 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzI3LCJpYXQiOjE3NTM4NzE0MjcsImp0aSI6IjZiM2RiZmYwNmVlMzQyMzg5MzdmYzZmMWFiZTUyZDE5IiwidXNlcl9pZCI6IjE4In0.5YF6tICNI1o9IcGkNBQhjY5BeqdfTsocf7pUFZ1Yq6Q'}
+2025-07-30 10:30:29,555 - INFO - Test: Get Doctor Profile
+2025-07-30 10:30:29,557 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:30:29,557 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:30:29,557 - INFO - Result: FAIL
+
+2025-07-30 10:30:29,561 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzI3LCJpYXQiOjE3NTM4NzE0MjcsImp0aSI6IjZiM2RiZmYwNmVlMzQyMzg5MzdmYzZmMWFiZTUyZDE5IiwidXNlcl9pZCI6IjE4In0.5YF6tICNI1o9IcGkNBQhjY5BeqdfTsocf7pUFZ1Yq6Q'}, Data={'phone': '3210987654', 'specialty': 'pediatrics'}
+2025-07-30 10:30:29,580 - INFO - Test: Update Doctor Profile
+2025-07-30 10:30:29,582 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:30:29,582 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:30:29,584 - INFO - Result: FAIL
+
+2025-07-30 10:30:29,584 - INFO - Logout request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzIzLCJpYXQiOjE3NTM4NzE0MjMsImp0aSI6Ijg2NzlkNTk5ZmEyYzQwNWY5NmRlODBhMTBiOGU2NjViIiwidXNlcl9pZCI6IjE2In0.L9S3HRCpWN2xQKX6yOCerdI3qjRUBQAL4eakcIOaQoA'}, Data={'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1NzgyMywiaWF0IjoxNzUzODcxNDIzLCJqdGkiOiJlNmJkNDY2MDQ4ZGU0ZDZjYTM3MGNiNmU0NGE5MjNmOCIsInVzZXJfaWQiOiIxNiJ9.qTBjnlTnXrEpyZSqh7isYLVJiSrEWN1sqHqNnBpAOgA'}
+2025-07-30 10:30:29,609 - INFO - Test: Logout Patient
+2025-07-30 10:30:29,611 - INFO - Status Code: 401 (Expected: 205)
+2025-07-30 10:30:29,612 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:30:29,614 - INFO - Result: FAIL
+
+2025-07-30 10:30:29,615 - INFO - Logout request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzIzLCJpYXQiOjE3NTM4NzE0MjMsImp0aSI6Ijg2NzlkNTk5ZmEyYzQwNWY5NmRlODBhMTBiOGU2NjViIiwidXNlcl9pZCI6IjE2In0.L9S3HRCpWN2xQKX6yOCerdI3qjRUBQAL4eakcIOaQoA'}, Data={'refresh': 'invalid_token'}
+2025-07-30 10:30:29,644 - INFO - Test: Logout with Invalid Token
+2025-07-30 10:30:29,645 - INFO - Status Code: 401 (Expected: 400)
+2025-07-30 10:30:29,646 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:30:29,646 - INFO - Result: FAIL
+
+2025-07-30 10:30:29,646 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzIzLCJpYXQiOjE3NTM4NzE0MjMsImp0aSI6Ijg2NzlkNTk5ZmEyYzQwNWY5NmRlODBhMTBiOGU2NjViIiwidXNlcl9pZCI6IjE2In0.L9S3HRCpWN2xQKX6yOCerdI3qjRUBQAL4eakcIOaQoA'}
+2025-07-30 10:30:29,687 - INFO - Test: Delete Patient Account
+2025-07-30 10:30:29,687 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:30:29,688 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:30:29,689 - INFO - Result: FAIL
+
+2025-07-30 10:30:29,691 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzI1LCJpYXQiOjE3NTM4NzE0MjUsImp0aSI6IjZmMWRkN2NiZTQwOTRjMzFhYTYyZTZkOWQ0OGY1Nzk5IiwidXNlcl9pZCI6IjE3In0.pLuWeKw5GSkjkUyf3F72DX9Nxjt-zxuzFlVV9hF-h2U'}
+2025-07-30 10:30:29,738 - INFO - Test: Delete Student Account
+2025-07-30 10:30:29,745 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:30:29,746 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:30:29,746 - INFO - Result: FAIL
+
+2025-07-30 10:30:29,746 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzI3LCJpYXQiOjE3NTM4NzE0MjcsImp0aSI6IjZiM2RiZmYwNmVlMzQyMzg5MzdmYzZmMWFiZTUyZDE5IiwidXNlcl9pZCI6IjE4In0.5YF6tICNI1o9IcGkNBQhjY5BeqdfTsocf7pUFZ1Yq6Q'}
+2025-07-30 10:30:29,772 - INFO - Test: Delete Doctor Account
+2025-07-30 10:30:29,773 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:30:29,775 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:30:29,775 - INFO - Result: FAIL
+
+2025-07-30 10:30:29,776 - INFO - Test Summary: 10/21 tests passed.
+2025-07-30 10:31:09,734 - ERROR - Database clear failed: 1146 (42S02): Table 'dentalhealth.token_blacklist_blackedtoken' doesn't exist
+2025-07-30 10:31:11,599 - INFO - Test: Register Patient (Valid)
+2025-07-30 10:31:11,599 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:31:11,600 - INFO - Response: {'user': {'id': 19, 'email': 'patient_20250730103109@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1Nzg3MSwiaWF0IjoxNzUzODcxNDcxLCJqdGkiOiJjYTg1NmJiZjQ4MTg0NTY1YmM5NWMyYzE1MDU1MmU5OSIsInVzZXJfaWQiOiIxOSJ9.MjppxW9bV1d8mJE4Hk_UWa74RlvrXf5mUw_h8D2hSls', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzcxLCJpYXQiOjE3NTM4NzE0NzEsImp0aSI6IjA3YjYzZmYzMDBmMjQ5ZDQ5NmRmNjU3MDQxOWNmNjE2IiwidXNlcl9pZCI6IjE5In0.v_hQsbiBy3XLRqsi-PIjlI120IZtWQcEKowvKAKfVAA'}
+2025-07-30 10:31:11,601 - INFO - Result: PASS
+
+2025-07-30 10:31:11,619 - INFO - Test: Register Patient (Duplicate Email)
+2025-07-30 10:31:11,620 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:31:11,620 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 10:31:11,621 - INFO - Result: PASS
+
+2025-07-30 10:31:11,651 - INFO - Test: Register Patient (Invalid User Type)
+2025-07-30 10:31:11,655 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:31:11,658 - INFO - Response: {'user_type': ['"invalid" is not a valid choice.']}
+2025-07-30 10:31:11,658 - INFO - Result: PASS
+
+2025-07-30 10:31:13,398 - INFO - Test: Register Student (Valid)
+2025-07-30 10:31:13,399 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:31:13,400 - INFO - Response: {'user': {'id': 20, 'email': 'student_20250730103109@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1Nzg3MywiaWF0IjoxNzUzODcxNDczLCJqdGkiOiI5NmQ5ZjVmNDNmMGQ0OTAwODIxODdiN2Q2NWYxNzc3NiIsInVzZXJfaWQiOiIyMCJ9.XlJlZ8_ppP9F2ErpeE_2hpcp-2ozL6fuDjddqRAdOxU', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzczLCJpYXQiOjE3NTM4NzE0NzMsImp0aSI6ImUzNDgwNjNkNDljZTRkNGZiYzA5YjcxOGJmYWY2Njc2IiwidXNlcl9pZCI6IjIwIn0.h78u11ogZy88rbmJP8bYf8bpu_SN3wYbnwVMoV0_B8E'}
+2025-07-30 10:31:13,401 - INFO - Result: PASS
+
+2025-07-30 10:31:15,242 - INFO - Test: Register Doctor (Valid)
+2025-07-30 10:31:15,243 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:31:15,243 - INFO - Response: {'user': {'id': 21, 'email': 'doctor_20250730103109@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1Nzg3NSwiaWF0IjoxNzUzODcxNDc1LCJqdGkiOiI4NDJhYTM3MDNkZDk0NDE4YTAyMTMyNDY0OTdkNzc2NiIsInVzZXJfaWQiOiIyMSJ9.uX-jw55iMgRw3xhBtpEmAFDPE67a5_qy_v3Ve9AFdwM', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzc1LCJpYXQiOjE3NTM4NzE0NzUsImp0aSI6IjUwODZlN2Y5NjgyNzQxNjZhY2E4Y2QzNmY1ZTJiNzYyIiwidXNlcl9pZCI6IjIxIn0.zaGhI5ft8AYyx6C0ouq0yYJr9ZvRjV4jFfeLXQRA6PE'}
+2025-07-30 10:31:15,244 - INFO - Result: PASS
+
+2025-07-30 10:31:17,172 - INFO - Login request for patient_20250730103109@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730103109@example.com', 'password': 'securepassword123'}
+2025-07-30 10:31:17,173 - INFO - Test: Login Patient (Valid)
+2025-07-30 10:31:17,174 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:31:17,174 - INFO - Response: {'user': {'id': 19, 'email': 'patient_20250730103109@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1Nzg3NywiaWF0IjoxNzUzODcxNDc3LCJqdGkiOiJmNmJkMGYwODNjZWI0ODRmYjFiMzNlNWZlOTNjOGRjZSIsInVzZXJfaWQiOiIxOSJ9.wFG_e28pXtL_ulOLNYgEZt0izS6YwW44QAEha1HE1HI', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzc3LCJpYXQiOjE3NTM4NzE0NzcsImp0aSI6IjAyN2FkMDAzYTZhYzQ2NTFhZGUxYTFkMTBjYTM1MDE2IiwidXNlcl9pZCI6IjE5In0.ry2tXB9ZWdLFH-xNw8i3J7MEzTtDzaglTSpfXkZEo8M'}
+2025-07-30 10:31:17,175 - INFO - Result: PASS
+
+2025-07-30 10:31:18,935 - INFO - Login request for student_20250730103109@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'student_20250730103109@example.com', 'password': 'securepassword123'}
+2025-07-30 10:31:18,936 - INFO - Test: Login Student (Valid)
+2025-07-30 10:31:18,937 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:31:18,937 - INFO - Response: {'user': {'id': 20, 'email': 'student_20250730103109@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1Nzg3OCwiaWF0IjoxNzUzODcxNDc4LCJqdGkiOiI2NDQ1MDE2ZDQzYzY0NTBmYjA1ZjA2MjYzNGI1MDUxZiIsInVzZXJfaWQiOiIyMCJ9.d6EOkg2uJQXi_siy-VjdxJZ5TBp5nMTpT6WmzI8HOeA', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzc4LCJpYXQiOjE3NTM4NzE0NzgsImp0aSI6Ijk4NzYwZGJjNjE2YzQ2MWFiOWYyNmJkMTE3YTE0Y2UzIiwidXNlcl9pZCI6IjIwIn0.FrqGUqGZjr59rs0kXVmdkTMPDSLPbm4zpJ05Ezy9BnE'}
+2025-07-30 10:31:18,937 - INFO - Result: PASS
+
+2025-07-30 10:31:20,682 - INFO - Login request for doctor_20250730103109@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'doctor_20250730103109@example.com', 'password': 'securepassword123'}
+2025-07-30 10:31:20,684 - INFO - Test: Login Doctor (Valid)
+2025-07-30 10:31:20,686 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:31:20,686 - INFO - Response: {'user': {'id': 21, 'email': 'doctor_20250730103109@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1Nzg4MCwiaWF0IjoxNzUzODcxNDgwLCJqdGkiOiIzNjIwOWRhMjdhZWY0NTQ2OGVlMTg5NDE3YzQyZTRmOSIsInVzZXJfaWQiOiIyMSJ9.SJlUIqMLKOtKEy42OtaIoxwGVdkm6Hv-hunR8Q1Y6XA', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzgwLCJpYXQiOjE3NTM4NzE0ODAsImp0aSI6IjEwOWNmNTVlYzRmODQwZDE4ZGM5NjQzMjQyYmQwOTJlIiwidXNlcl9pZCI6IjIxIn0.LxK5U2MCMOP8RdRmv-GCwf920hzq5ntcF0ykp2W6wWQ'}
+2025-07-30 10:31:20,687 - INFO - Result: PASS
+
+2025-07-30 10:31:20,708 - INFO - Login request for nonexistent_20250730103109@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'nonexistent_20250730103109@example.com', 'password': 'securepassword123'}
+2025-07-30 10:31:20,710 - INFO - Test: Login Patient (Invalid Email)
+2025-07-30 10:31:20,712 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:31:20,712 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:31:20,712 - INFO - Result: PASS
+
+2025-07-30 10:31:22,601 - INFO - Login request for patient_20250730103109@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730103109@example.com', 'password': 'wrongpassword'}
+2025-07-30 10:31:22,603 - INFO - Test: Login Patient (Incorrect Password)
+2025-07-30 10:31:22,604 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:31:22,605 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:31:22,605 - INFO - Result: PASS
+
+2025-07-30 10:31:22,605 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzc3LCJpYXQiOjE3NTM4NzE0NzcsImp0aSI6IjAyN2FkMDAzYTZhYzQ2NTFhZGUxYTFkMTBjYTM1MDE2IiwidXNlcl9pZCI6IjE5In0.ry2tXB9ZWdLFH-xNw8i3J7MEzTtDzaglTSpfXkZEo8M'}
+2025-07-30 10:31:22,617 - INFO - Test: Get Patient Profile
+2025-07-30 10:31:22,617 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:31:22,617 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:31:22,618 - INFO - Result: FAIL
+
+2025-07-30 10:31:22,618 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzc3LCJpYXQiOjE3NTM4NzE0NzcsImp0aSI6IjAyN2FkMDAzYTZhYzQ2NTFhZGUxYTFkMTBjYTM1MDE2IiwidXNlcl9pZCI6IjE5In0.ry2tXB9ZWdLFH-xNw8i3J7MEzTtDzaglTSpfXkZEo8M'}, Data={'phone': '9876543210', 'gender': 'male'}
+2025-07-30 10:31:22,624 - INFO - Test: Update Patient Profile
+2025-07-30 10:31:22,628 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:31:22,629 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:31:22,629 - INFO - Result: FAIL
+
+2025-07-30 10:31:22,629 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzc4LCJpYXQiOjE3NTM4NzE0NzgsImp0aSI6Ijk4NzYwZGJjNjE2YzQ2MWFiOWYyNmJkMTE3YTE0Y2UzIiwidXNlcl9pZCI6IjIwIn0.FrqGUqGZjr59rs0kXVmdkTMPDSLPbm4zpJ05Ezy9BnE'}
+2025-07-30 10:31:22,643 - INFO - Test: Get Student Profile
+2025-07-30 10:31:22,649 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:31:22,649 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:31:22,649 - INFO - Result: FAIL
+
+2025-07-30 10:31:22,649 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzc4LCJpYXQiOjE3NTM4NzE0NzgsImp0aSI6Ijk4NzYwZGJjNjE2YzQ2MWFiOWYyNmJkMTE3YTE0Y2UzIiwidXNlcl9pZCI6IjIwIn0.FrqGUqGZjr59rs0kXVmdkTMPDSLPbm4zpJ05Ezy9BnE'}, Data={'phone': '5432109876', 'specialty': 'orthodontics'}
+2025-07-30 10:31:22,666 - INFO - Test: Update Student Profile
+2025-07-30 10:31:22,671 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:31:22,672 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:31:22,672 - INFO - Result: FAIL
+
+2025-07-30 10:31:22,672 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzgwLCJpYXQiOjE3NTM4NzE0ODAsImp0aSI6IjEwOWNmNTVlYzRmODQwZDE4ZGM5NjQzMjQyYmQwOTJlIiwidXNlcl9pZCI6IjIxIn0.LxK5U2MCMOP8RdRmv-GCwf920hzq5ntcF0ykp2W6wWQ'}
+2025-07-30 10:31:22,682 - INFO - Test: Get Doctor Profile
+2025-07-30 10:31:22,685 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:31:22,685 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:31:22,686 - INFO - Result: FAIL
+
+2025-07-30 10:31:22,686 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzgwLCJpYXQiOjE3NTM4NzE0ODAsImp0aSI6IjEwOWNmNTVlYzRmODQwZDE4ZGM5NjQzMjQyYmQwOTJlIiwidXNlcl9pZCI6IjIxIn0.LxK5U2MCMOP8RdRmv-GCwf920hzq5ntcF0ykp2W6wWQ'}, Data={'phone': '3210987654', 'specialty': 'pediatrics'}
+2025-07-30 10:31:22,709 - INFO - Test: Update Doctor Profile
+2025-07-30 10:31:22,711 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:31:22,712 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:31:22,714 - INFO - Result: FAIL
+
+2025-07-30 10:31:22,714 - INFO - Logout request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzc3LCJpYXQiOjE3NTM4NzE0NzcsImp0aSI6IjAyN2FkMDAzYTZhYzQ2NTFhZGUxYTFkMTBjYTM1MDE2IiwidXNlcl9pZCI6IjE5In0.ry2tXB9ZWdLFH-xNw8i3J7MEzTtDzaglTSpfXkZEo8M'}, Data={'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1Nzg3NywiaWF0IjoxNzUzODcxNDc3LCJqdGkiOiJmNmJkMGYwODNjZWI0ODRmYjFiMzNlNWZlOTNjOGRjZSIsInVzZXJfaWQiOiIxOSJ9.wFG_e28pXtL_ulOLNYgEZt0izS6YwW44QAEha1HE1HI'}
+2025-07-30 10:31:22,737 - INFO - Test: Logout Patient
+2025-07-30 10:31:22,738 - INFO - Status Code: 401 (Expected: 205)
+2025-07-30 10:31:22,739 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:31:22,742 - INFO - Result: FAIL
+
+2025-07-30 10:31:22,745 - INFO - Logout request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzc3LCJpYXQiOjE3NTM4NzE0NzcsImp0aSI6IjAyN2FkMDAzYTZhYzQ2NTFhZGUxYTFkMTBjYTM1MDE2IiwidXNlcl9pZCI6IjE5In0.ry2tXB9ZWdLFH-xNw8i3J7MEzTtDzaglTSpfXkZEo8M'}, Data={'refresh': 'invalid_token'}
+2025-07-30 10:31:22,786 - INFO - Test: Logout with Invalid Token
+2025-07-30 10:31:22,788 - INFO - Status Code: 401 (Expected: 400)
+2025-07-30 10:31:22,789 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:31:22,794 - INFO - Result: FAIL
+
+2025-07-30 10:31:22,798 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzc3LCJpYXQiOjE3NTM4NzE0NzcsImp0aSI6IjAyN2FkMDAzYTZhYzQ2NTFhZGUxYTFkMTBjYTM1MDE2IiwidXNlcl9pZCI6IjE5In0.ry2tXB9ZWdLFH-xNw8i3J7MEzTtDzaglTSpfXkZEo8M'}
+2025-07-30 10:31:22,837 - INFO - Test: Delete Patient Account
+2025-07-30 10:31:22,838 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:31:22,839 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:31:22,840 - INFO - Result: FAIL
+
+2025-07-30 10:31:22,841 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzc4LCJpYXQiOjE3NTM4NzE0NzgsImp0aSI6Ijk4NzYwZGJjNjE2YzQ2MWFiOWYyNmJkMTE3YTE0Y2UzIiwidXNlcl9pZCI6IjIwIn0.FrqGUqGZjr59rs0kXVmdkTMPDSLPbm4zpJ05Ezy9BnE'}
+2025-07-30 10:31:22,873 - INFO - Test: Delete Student Account
+2025-07-30 10:31:22,873 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:31:22,873 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:31:22,874 - INFO - Result: FAIL
+
+2025-07-30 10:31:22,874 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcxNzgwLCJpYXQiOjE3NTM4NzE0ODAsImp0aSI6IjEwOWNmNTVlYzRmODQwZDE4ZGM5NjQzMjQyYmQwOTJlIiwidXNlcl9pZCI6IjIxIn0.LxK5U2MCMOP8RdRmv-GCwf920hzq5ntcF0ykp2W6wWQ'}
+2025-07-30 10:31:22,905 - INFO - Test: Delete Doctor Account
+2025-07-30 10:31:22,905 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:31:22,905 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:31:22,905 - INFO - Result: FAIL
+
+2025-07-30 10:31:22,905 - INFO - Test Summary: 10/21 tests passed.
+2025-07-30 10:49:02,362 - INFO - Database cleared of test users, profiles, and tokens.
+2025-07-30 10:49:02,364 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730104902@example.com', 'fullname': 'John Doe', 'phone': '1234567890', 'password': 'securepassword123', 'user_type': 'patient'}
+2025-07-30 10:49:05,911 - INFO - Test: Register Patient (Valid)
+2025-07-30 10:49:05,913 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:49:05,914 - INFO - Response: {'user': {'id': 22, 'email': 'patient_20250730104902@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1ODk0NSwiaWF0IjoxNzUzODcyNTQ1LCJqdGkiOiI5N2Q5NDMyMjY0OGQ0YjUzOTBlZDI1NDRkNWM3N2Q0OSIsInVzZXJfaWQiOiIyMiJ9.PkHz1QjDLwrnEfc6tOLm3qAKc3d5tyiDzTquwkDoXpg', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODQ1LCJpYXQiOjE3NTM4NzI1NDUsImp0aSI6ImM2MDYzYTAxMTAxYjQzNTU5NmNkNzY5MDUwMmJkZjAyIiwidXNlcl9pZCI6IjIyIn0.8sOVJ0cUeTPPXsU_hyft9q8xhAOuz1KqqR5Y1zLxZco'}
+2025-07-30 10:49:05,915 - INFO - Result: PASS
+
+2025-07-30 10:49:05,915 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730104902@example.com', 'fullname': 'Jane Doe', 'phone': '0987654321', 'password': 'securepassword123', 'user_type': 'patient'}
+2025-07-30 10:49:05,948 - INFO - Test: Register Patient (Duplicate Email)
+2025-07-30 10:49:05,948 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:49:05,952 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 10:49:05,952 - INFO - Result: PASS
+
+2025-07-30 10:49:05,953 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'invalid_20250730104902@example.com', 'fullname': 'Invalid User', 'phone': '1122334455', 'password': 'securepassword123', 'user_type': 'invalid'}
+2025-07-30 10:49:06,053 - INFO - Test: Register Patient (Invalid User Type)
+2025-07-30 10:49:06,060 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:49:06,062 - INFO - Response: {'user_type': ['"invalid" is not a valid choice.']}
+2025-07-30 10:49:06,062 - INFO - Result: PASS
+
+2025-07-30 10:49:06,065 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'student_20250730104902@example.com', 'fullname': 'Jane Smith', 'phone': '0987654321', 'password': 'securepassword123', 'user_type': 'student'}
+2025-07-30 10:49:09,279 - INFO - Test: Register Student (Valid)
+2025-07-30 10:49:09,281 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:49:09,282 - INFO - Response: {'user': {'id': 23, 'email': 'student_20250730104902@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1ODk0OSwiaWF0IjoxNzUzODcyNTQ5LCJqdGkiOiIyNjNhZGRjNDE0MzM0MTkyOTY2M2U2YjdhYzNkM2M0YyIsInVzZXJfaWQiOiIyMyJ9.8bhQWiz7TI3z1byO1OtlGtitEw_M-gRpSBjqaHM-QHk', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODQ5LCJpYXQiOjE3NTM4NzI1NDksImp0aSI6Ijg5NzgyMGM5NWExMjQxZjliY2M0NDZlNjQ5ZjJmNDAzIiwidXNlcl9pZCI6IjIzIn0._eHYMYpQ4Cz5YR66E4NyM3lnE9VOvzN6DTr7ALm2008'}
+2025-07-30 10:49:09,283 - INFO - Result: PASS
+
+2025-07-30 10:49:09,283 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'doctor_20250730104902@example.com', 'fullname': 'Alice Brown', 'phone': '1122334455', 'password': 'securepassword123', 'user_type': 'doctor'}
+2025-07-30 10:49:11,488 - INFO - Test: Register Doctor (Valid)
+2025-07-30 10:49:11,491 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 10:49:11,492 - INFO - Response: {'user': {'id': 24, 'email': 'doctor_20250730104902@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1ODk1MSwiaWF0IjoxNzUzODcyNTUxLCJqdGkiOiIzOWIwNmRiNGE5NDY0ZjJiODVjMjg2Nzg4OTQxYzRmNCIsInVzZXJfaWQiOiIyNCJ9.4DyRIEwosANDaDRELaHK-O5R1bAwC9bjJbqnTHO--a4', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODUxLCJpYXQiOjE3NTM4NzI1NTEsImp0aSI6IjdiMmQzNTViNTI3MTQxZTdhOTJlMjM1MzBjOTg0MGE3IiwidXNlcl9pZCI6IjI0In0.1gLv-b1giB0H2KB3i_nEXcYwoEXpyaLznvEp9PPAJNU'}
+2025-07-30 10:49:11,493 - INFO - Result: PASS
+
+2025-07-30 10:49:11,493 - INFO - Login request for patient_20250730104902@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730104902@example.com', 'password': 'securepassword123'}
+2025-07-30 10:49:13,848 - INFO - Test: Login Patient (Valid)
+2025-07-30 10:49:13,849 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:49:13,850 - INFO - Response: {'user': {'id': 22, 'email': 'patient_20250730104902@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1ODk1MywiaWF0IjoxNzUzODcyNTUzLCJqdGkiOiIzNmIyNzE0NDI3Y2E0MDEwYmQ1ZGE5NjE4NDc3NWU1NiIsInVzZXJfaWQiOiIyMiJ9.kOE00QuzBYQeoSpNT8TY6IDwHs-0zqrSdC6ocUzKwcY', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODUzLCJpYXQiOjE3NTM4NzI1NTMsImp0aSI6IjIyMWVjZjBiYWQ5ZTQzMWM4Zjk3MzU2ODVjZDg4ZDM3IiwidXNlcl9pZCI6IjIyIn0.zxi_xYeHYVAjB3NsDH7yarj21IwU9PnPG2IxKYckGQ0'}
+2025-07-30 10:49:13,851 - INFO - Result: PASS
+
+2025-07-30 10:49:13,851 - INFO - Login request for student_20250730104902@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'student_20250730104902@example.com', 'password': 'securepassword123'}
+2025-07-30 10:49:16,220 - INFO - Test: Login Student (Valid)
+2025-07-30 10:49:16,221 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:49:16,222 - INFO - Response: {'user': {'id': 23, 'email': 'student_20250730104902@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1ODk1NiwiaWF0IjoxNzUzODcyNTU2LCJqdGkiOiI4YWY4OWY4MWIwZDQ0NzZiOGViN2ExODkyN2IzNjc0MiIsInVzZXJfaWQiOiIyMyJ9.yZHgGzpcK72hlperRxBFp7shDwIWV-adTNRHLFMgq4Y', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODU2LCJpYXQiOjE3NTM4NzI1NTYsImp0aSI6IjUwMTg3YzYyNjhlZDQzNmE4MjEwYzkxMzc1NWZhZDk3IiwidXNlcl9pZCI6IjIzIn0.6DYw60bb1dByIdkHcFnbemwfUq-0OX1Y8JzEtlC7iOA'}
+2025-07-30 10:49:16,223 - INFO - Result: PASS
+
+2025-07-30 10:49:16,223 - INFO - Login request for doctor_20250730104902@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'doctor_20250730104902@example.com', 'password': 'securepassword123'}
+2025-07-30 10:49:17,960 - INFO - Test: Login Doctor (Valid)
+2025-07-30 10:49:17,961 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 10:49:17,962 - INFO - Response: {'user': {'id': 24, 'email': 'doctor_20250730104902@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1ODk1NywiaWF0IjoxNzUzODcyNTU3LCJqdGkiOiIzMzJkNjMzNDcxMWU0ZTdkOTk1OWVhZWNlOTBlMWExNyIsInVzZXJfaWQiOiIyNCJ9.ZhCzNN3KcZ2lmxYIlfN0BvqgtAYjTYN6fWfJdcES8os', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODU3LCJpYXQiOjE3NTM4NzI1NTcsImp0aSI6ImFiYjNiNzc0ZGNjZTQyZGQ5NjkyM2RlMDhjNjFiMTUwIiwidXNlcl9pZCI6IjI0In0.eZDAtQntuTIaoQfSwBL7x-rhXNRYKunlUM4Juk0s3aE'}
+2025-07-30 10:49:17,963 - INFO - Result: PASS
+
+2025-07-30 10:49:17,963 - INFO - Login request for nonexistent_20250730104902@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'nonexistent_20250730104902@example.com', 'password': 'securepassword123'}
+2025-07-30 10:49:17,984 - INFO - Test: Login Patient (Invalid Email)
+2025-07-30 10:49:17,985 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:49:17,985 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:49:17,986 - INFO - Result: PASS
+
+2025-07-30 10:49:17,992 - INFO - Login request for patient_20250730104902@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730104902@example.com', 'password': 'wrongpassword'}
+2025-07-30 10:49:19,882 - INFO - Test: Login Patient (Incorrect Password)
+2025-07-30 10:49:19,883 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 10:49:19,883 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 10:49:19,884 - INFO - Result: PASS
+
+2025-07-30 10:49:19,884 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODUzLCJpYXQiOjE3NTM4NzI1NTMsImp0aSI6IjIyMWVjZjBiYWQ5ZTQzMWM4Zjk3MzU2ODVjZDg4ZDM3IiwidXNlcl9pZCI6IjIyIn0.zxi_xYeHYVAjB3NsDH7yarj21IwU9PnPG2IxKYckGQ0'}
+2025-07-30 10:49:19,891 - INFO - Test: Get Patient Profile
+2025-07-30 10:49:19,892 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:49:19,892 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:49:19,892 - INFO - Result: FAIL
+
+2025-07-30 10:49:19,892 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODUzLCJpYXQiOjE3NTM4NzI1NTMsImp0aSI6IjIyMWVjZjBiYWQ5ZTQzMWM4Zjk3MzU2ODVjZDg4ZDM3IiwidXNlcl9pZCI6IjIyIn0.zxi_xYeHYVAjB3NsDH7yarj21IwU9PnPG2IxKYckGQ0'}, Data={'phone': '9876543210', 'gender': 'male'}
+2025-07-30 10:49:19,902 - INFO - Test: Update Patient Profile
+2025-07-30 10:49:19,902 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:49:19,902 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:49:19,903 - INFO - Result: FAIL
+
+2025-07-30 10:49:19,903 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODU2LCJpYXQiOjE3NTM4NzI1NTYsImp0aSI6IjUwMTg3YzYyNjhlZDQzNmE4MjEwYzkxMzc1NWZhZDk3IiwidXNlcl9pZCI6IjIzIn0.6DYw60bb1dByIdkHcFnbemwfUq-0OX1Y8JzEtlC7iOA'}
+2025-07-30 10:49:19,911 - INFO - Test: Get Student Profile
+2025-07-30 10:49:19,911 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:49:19,912 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:49:19,912 - INFO - Result: FAIL
+
+2025-07-30 10:49:19,913 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODU2LCJpYXQiOjE3NTM4NzI1NTYsImp0aSI6IjUwMTg3YzYyNjhlZDQzNmE4MjEwYzkxMzc1NWZhZDk3IiwidXNlcl9pZCI6IjIzIn0.6DYw60bb1dByIdkHcFnbemwfUq-0OX1Y8JzEtlC7iOA'}, Data={'phone': '5432109876', 'specialty': 'orthodontics'}
+2025-07-30 10:49:19,929 - INFO - Test: Update Student Profile
+2025-07-30 10:49:19,931 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:49:19,931 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:49:19,935 - INFO - Result: FAIL
+
+2025-07-30 10:49:19,935 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODU3LCJpYXQiOjE3NTM4NzI1NTcsImp0aSI6ImFiYjNiNzc0ZGNjZTQyZGQ5NjkyM2RlMDhjNjFiMTUwIiwidXNlcl9pZCI6IjI0In0.eZDAtQntuTIaoQfSwBL7x-rhXNRYKunlUM4Juk0s3aE'}
+2025-07-30 10:49:19,961 - INFO - Test: Get Doctor Profile
+2025-07-30 10:49:19,961 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:49:19,962 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:49:19,962 - INFO - Result: FAIL
+
+2025-07-30 10:49:19,962 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODU3LCJpYXQiOjE3NTM4NzI1NTcsImp0aSI6ImFiYjNiNzc0ZGNjZTQyZGQ5NjkyM2RlMDhjNjFiMTUwIiwidXNlcl9pZCI6IjI0In0.eZDAtQntuTIaoQfSwBL7x-rhXNRYKunlUM4Juk0s3aE'}, Data={'phone': '3210987654', 'specialty': 'pediatrics'}
+2025-07-30 10:49:19,989 - INFO - Test: Update Doctor Profile
+2025-07-30 10:49:19,996 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 10:49:19,997 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:49:19,997 - INFO - Result: FAIL
+
+2025-07-30 10:49:19,997 - INFO - Logout request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODUzLCJpYXQiOjE3NTM4NzI1NTMsImp0aSI6IjIyMWVjZjBiYWQ5ZTQzMWM4Zjk3MzU2ODVjZDg4ZDM3IiwidXNlcl9pZCI6IjIyIn0.zxi_xYeHYVAjB3NsDH7yarj21IwU9PnPG2IxKYckGQ0'}, Data={'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1ODk1MywiaWF0IjoxNzUzODcyNTUzLCJqdGkiOiIzNmIyNzE0NDI3Y2E0MDEwYmQ1ZGE5NjE4NDc3NWU1NiIsInVzZXJfaWQiOiIyMiJ9.kOE00QuzBYQeoSpNT8TY6IDwHs-0zqrSdC6ocUzKwcY'}
+2025-07-30 10:49:20,032 - INFO - Test: Logout Patient
+2025-07-30 10:49:20,032 - INFO - Status Code: 401 (Expected: 205)
+2025-07-30 10:49:20,032 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:49:20,032 - INFO - Result: FAIL
+
+2025-07-30 10:49:20,032 - INFO - Logout request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODUzLCJpYXQiOjE3NTM4NzI1NTMsImp0aSI6IjIyMWVjZjBiYWQ5ZTQzMWM4Zjk3MzU2ODVjZDg4ZDM3IiwidXNlcl9pZCI6IjIyIn0.zxi_xYeHYVAjB3NsDH7yarj21IwU9PnPG2IxKYckGQ0'}, Data={'refresh': 'invalid_token'}
+2025-07-30 10:49:20,054 - INFO - Test: Logout with Invalid Token
+2025-07-30 10:49:20,055 - INFO - Status Code: 401 (Expected: 400)
+2025-07-30 10:49:20,055 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:49:20,064 - INFO - Result: FAIL
+
+2025-07-30 10:49:20,064 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODUzLCJpYXQiOjE3NTM4NzI1NTMsImp0aSI6IjIyMWVjZjBiYWQ5ZTQzMWM4Zjk3MzU2ODVjZDg4ZDM3IiwidXNlcl9pZCI6IjIyIn0.zxi_xYeHYVAjB3NsDH7yarj21IwU9PnPG2IxKYckGQ0'}
+2025-07-30 10:49:20,088 - INFO - Test: Delete Patient Account
+2025-07-30 10:49:20,089 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:49:20,089 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:49:20,098 - INFO - Result: FAIL
+
+2025-07-30 10:49:20,098 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODU2LCJpYXQiOjE3NTM4NzI1NTYsImp0aSI6IjUwMTg3YzYyNjhlZDQzNmE4MjEwYzkxMzc1NWZhZDk3IiwidXNlcl9pZCI6IjIzIn0.6DYw60bb1dByIdkHcFnbemwfUq-0OX1Y8JzEtlC7iOA'}
+2025-07-30 10:49:20,116 - INFO - Test: Delete Student Account
+2025-07-30 10:49:20,117 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:49:20,117 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:49:20,117 - INFO - Result: FAIL
+
+2025-07-30 10:49:20,117 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODcyODU3LCJpYXQiOjE3NTM4NzI1NTcsImp0aSI6ImFiYjNiNzc0ZGNjZTQyZGQ5NjkyM2RlMDhjNjFiMTUwIiwidXNlcl9pZCI6IjI0In0.eZDAtQntuTIaoQfSwBL7x-rhXNRYKunlUM4Juk0s3aE'}
+2025-07-30 10:49:20,136 - INFO - Test: Delete Doctor Account
+2025-07-30 10:49:20,139 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 10:49:20,139 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 10:49:20,139 - INFO - Result: FAIL
+
+2025-07-30 10:49:20,140 - INFO - Test Summary: 10/21 tests passed.
+2025-07-30 11:05:20,759 - INFO - Database cleared of test users, profiles, and tokens.
+2025-07-30 11:05:20,760 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730110520@example.com', 'fullname': 'John Doe', 'phone': '1234567890', 'password': 'securepassword123', 'user_type': 'patient'}
+2025-07-30 11:05:22,190 - INFO - Test: Register Patient (Valid)
+2025-07-30 11:05:22,191 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 11:05:22,192 - INFO - Response: {'user': {'id': 25, 'email': 'patient_20250730110520@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1OTkyMiwiaWF0IjoxNzUzODczNTIyLCJqdGkiOiI1Y2U5MGZkZmY2ZGE0YTUxODM1ZGUwNDFmODlhNThlYiIsInVzZXJfaWQiOiIyNSJ9.y69p0wzIlka1KF-kF91tOnb2CbMTr5522dJFvvoQpRE', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODIyLCJpYXQiOjE3NTM4NzM1MjIsImp0aSI6ImY2NmY4ZDAyMDAzZDQwOTA4OTA4Yjc1MmU2N2RmNmM4IiwidXNlcl9pZCI6IjI1In0.dBHKEx7cuCKrZfQUkJWlEYUVpGUOLSRxppuxLGU7OFc'}
+2025-07-30 11:05:22,193 - INFO - Result: PASS
+
+2025-07-30 11:05:22,193 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730110520@example.com', 'fullname': 'Jane Doe', 'phone': '0987654321', 'password': 'securepassword123', 'user_type': 'patient'}
+2025-07-30 11:05:22,208 - INFO - Test: Register Patient (Duplicate Email)
+2025-07-30 11:05:22,211 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 11:05:22,212 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 11:05:22,212 - INFO - Result: PASS
+
+2025-07-30 11:05:22,212 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'invalid_20250730110520@example.com', 'fullname': 'Invalid User', 'phone': '1122334455', 'password': 'securepassword123', 'user_type': 'invalid'}
+2025-07-30 11:05:22,256 - INFO - Test: Register Patient (Invalid User Type)
+2025-07-30 11:05:22,259 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 11:05:22,264 - INFO - Response: {'user_type': ['"invalid" is not a valid choice.']}
+2025-07-30 11:05:22,265 - INFO - Result: PASS
+
+2025-07-30 11:05:22,266 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'student_20250730110520@example.com', 'fullname': 'Jane Smith', 'phone': '0987654321', 'password': 'securepassword123', 'user_type': 'student'}
+2025-07-30 11:05:23,595 - INFO - Test: Register Student (Valid)
+2025-07-30 11:05:23,595 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 11:05:23,596 - INFO - Response: {'user': {'id': 26, 'email': 'student_20250730110520@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1OTkyMywiaWF0IjoxNzUzODczNTIzLCJqdGkiOiJiZTY3NTQwN2Y4MGM0YTFhYjRjOTk3ODc5ZjdiZTcyYSIsInVzZXJfaWQiOiIyNiJ9.evViBK_QGsbR2KMkF89wjTAyZUC94NXK1VRBJM1HrK4', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODIzLCJpYXQiOjE3NTM4NzM1MjMsImp0aSI6ImJmMzkzMzJiMWY1ZjRjZDY4ZDg5MDdjNTA5M2QzYmIyIiwidXNlcl9pZCI6IjI2In0.p_XC408nMFEASaIzdtGUf4Y-guclooJKzZZorRdOxN8'}
+2025-07-30 11:05:23,596 - INFO - Result: PASS
+
+2025-07-30 11:05:23,598 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'doctor_20250730110520@example.com', 'fullname': 'Alice Brown', 'phone': '1122334455', 'password': 'securepassword123', 'user_type': 'doctor'}
+2025-07-30 11:05:25,102 - INFO - Test: Register Doctor (Valid)
+2025-07-30 11:05:25,103 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 11:05:25,103 - INFO - Response: {'user': {'id': 27, 'email': 'doctor_20250730110520@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1OTkyNSwiaWF0IjoxNzUzODczNTI1LCJqdGkiOiJhZjFjMTgxZTY3Nzk0N2FkODU2ZjMyZDU0ZWEyYmI2ZCIsInVzZXJfaWQiOiIyNyJ9.iHuI57w_XS2BB238HQWzftyyxlxhdZPi-SMnwPQueO8', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI1LCJpYXQiOjE3NTM4NzM1MjUsImp0aSI6Ijc3NzYxZjAzZjAxYTQyZjJiMjQ0N2M3MDE2ZDRiMzAxIiwidXNlcl9pZCI6IjI3In0.ckA2gzrgOrn-DdeDI9hmAiAjXAtcGlRyqkHLWG9NLjU'}
+2025-07-30 11:05:25,104 - INFO - Result: PASS
+
+2025-07-30 11:05:25,104 - INFO - Login request for patient_20250730110520@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730110520@example.com', 'password': 'securepassword123'}
+2025-07-30 11:05:26,643 - INFO - Test: Login Patient (Valid)
+2025-07-30 11:05:26,644 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 11:05:26,644 - INFO - Response: {'user': {'id': 25, 'email': 'patient_20250730110520@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1OTkyNiwiaWF0IjoxNzUzODczNTI2LCJqdGkiOiI1OGViMGNlMzZiMDE0YjFhODAyYzgzZTRlYmRlZmMyNSIsInVzZXJfaWQiOiIyNSJ9.JBzcZCITUZv_grKOVue8uo1tBUCK4kftoocoJqHve5I', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI2LCJpYXQiOjE3NTM4NzM1MjYsImp0aSI6IjEzZDY4YjFkOGM3NzQ5ZjJiNTIyYjcwYmVlZWQxNzI4IiwidXNlcl9pZCI6IjI1In0.4p7cMS3-SQVRRHZ7e7vq3w_JGs22LIEHkE4APYslGiA'}
+2025-07-30 11:05:26,645 - INFO - Result: PASS
+
+2025-07-30 11:05:26,645 - INFO - Login request for student_20250730110520@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'student_20250730110520@example.com', 'password': 'securepassword123'}
+2025-07-30 11:05:27,920 - INFO - Test: Login Student (Valid)
+2025-07-30 11:05:27,920 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 11:05:27,921 - INFO - Response: {'user': {'id': 26, 'email': 'student_20250730110520@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1OTkyNywiaWF0IjoxNzUzODczNTI3LCJqdGkiOiJkYzMxZjQ3NjY1YmU0YmIyODA2M2JhYzAzMjA2OTFlZCIsInVzZXJfaWQiOiIyNiJ9.GG0nF6mZzQDUg2jkSJkJ_cg1GT6FHxeigx0jZMsKyq0', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI3LCJpYXQiOjE3NTM4NzM1MjcsImp0aSI6IjJjYzMwOTk2ZDFmZjRiMDBhNTIzYTUyNjI0NzZlMmM0IiwidXNlcl9pZCI6IjI2In0.x4RjW4ZyYdhsBRcZn1Fy8D7f5JndRTznX8FTmoSCgCE'}
+2025-07-30 11:05:27,921 - INFO - Result: PASS
+
+2025-07-30 11:05:27,922 - INFO - Login request for doctor_20250730110520@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'doctor_20250730110520@example.com', 'password': 'securepassword123'}
+2025-07-30 11:05:29,036 - INFO - Test: Login Doctor (Valid)
+2025-07-30 11:05:29,036 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 11:05:29,036 - INFO - Response: {'user': {'id': 27, 'email': 'doctor_20250730110520@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1OTkyOSwiaWF0IjoxNzUzODczNTI5LCJqdGkiOiI5YzQ4Yzc3MzA4NDk0ODdhOGMwMDg0YmRhNDVhYTI3NyIsInVzZXJfaWQiOiIyNyJ9.OCgRZ5Qd-TFCRCyU7s21W6E0jKTSqR1PdXy1ARl-ivo', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI5LCJpYXQiOjE3NTM4NzM1MjksImp0aSI6IjE1OGQ3Y2UyOWRhNTRkMjE5OWQ4M2FkNzBhYTg4YmUzIiwidXNlcl9pZCI6IjI3In0.NLDFT31K22rWmo5hyxmclO3J_A_h-UerHS0WtkqmNDc'}
+2025-07-30 11:05:29,037 - INFO - Result: PASS
+
+2025-07-30 11:05:29,037 - INFO - Login request for nonexistent_20250730110520@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'nonexistent_20250730110520@example.com', 'password': 'securepassword123'}
+2025-07-30 11:05:29,049 - INFO - Test: Login Patient (Invalid Email)
+2025-07-30 11:05:29,050 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 11:05:29,050 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 11:05:29,050 - INFO - Result: PASS
+
+2025-07-30 11:05:29,051 - INFO - Login request for patient_20250730110520@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730110520@example.com', 'password': 'wrongpassword'}
+2025-07-30 11:05:30,024 - INFO - Test: Login Patient (Incorrect Password)
+2025-07-30 11:05:30,025 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 11:05:30,025 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 11:05:30,026 - INFO - Result: PASS
+
+2025-07-30 11:05:30,026 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI2LCJpYXQiOjE3NTM4NzM1MjYsImp0aSI6IjEzZDY4YjFkOGM3NzQ5ZjJiNTIyYjcwYmVlZWQxNzI4IiwidXNlcl9pZCI6IjI1In0.4p7cMS3-SQVRRHZ7e7vq3w_JGs22LIEHkE4APYslGiA'}
+2025-07-30 11:05:30,030 - INFO - Test: Get Patient Profile
+2025-07-30 11:05:30,031 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 11:05:30,031 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:05:30,032 - INFO - Result: FAIL
+
+2025-07-30 11:05:30,032 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI2LCJpYXQiOjE3NTM4NzM1MjYsImp0aSI6IjEzZDY4YjFkOGM3NzQ5ZjJiNTIyYjcwYmVlZWQxNzI4IiwidXNlcl9pZCI6IjI1In0.4p7cMS3-SQVRRHZ7e7vq3w_JGs22LIEHkE4APYslGiA'}, Data={'phone': '9876543210', 'gender': 'male'}
+2025-07-30 11:05:30,043 - INFO - Test: Update Patient Profile
+2025-07-30 11:05:30,043 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 11:05:30,044 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:05:30,044 - INFO - Result: FAIL
+
+2025-07-30 11:05:30,044 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI3LCJpYXQiOjE3NTM4NzM1MjcsImp0aSI6IjJjYzMwOTk2ZDFmZjRiMDBhNTIzYTUyNjI0NzZlMmM0IiwidXNlcl9pZCI6IjI2In0.x4RjW4ZyYdhsBRcZn1Fy8D7f5JndRTznX8FTmoSCgCE'}
+2025-07-30 11:05:30,075 - INFO - Test: Get Student Profile
+2025-07-30 11:05:30,075 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 11:05:30,075 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:05:30,076 - INFO - Result: FAIL
+
+2025-07-30 11:05:30,076 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI3LCJpYXQiOjE3NTM4NzM1MjcsImp0aSI6IjJjYzMwOTk2ZDFmZjRiMDBhNTIzYTUyNjI0NzZlMmM0IiwidXNlcl9pZCI6IjI2In0.x4RjW4ZyYdhsBRcZn1Fy8D7f5JndRTznX8FTmoSCgCE'}, Data={'phone': '5432109876', 'specialty': 'orthodontics'}
+2025-07-30 11:05:30,088 - INFO - Test: Update Student Profile
+2025-07-30 11:05:30,092 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 11:05:30,102 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:05:30,102 - INFO - Result: FAIL
+
+2025-07-30 11:05:30,103 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI5LCJpYXQiOjE3NTM4NzM1MjksImp0aSI6IjE1OGQ3Y2UyOWRhNTRkMjE5OWQ4M2FkNzBhYTg4YmUzIiwidXNlcl9pZCI6IjI3In0.NLDFT31K22rWmo5hyxmclO3J_A_h-UerHS0WtkqmNDc'}
+2025-07-30 11:05:30,113 - INFO - Test: Get Doctor Profile
+2025-07-30 11:05:30,113 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 11:05:30,113 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:05:30,114 - INFO - Result: FAIL
+
+2025-07-30 11:05:30,114 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI5LCJpYXQiOjE3NTM4NzM1MjksImp0aSI6IjE1OGQ3Y2UyOWRhNTRkMjE5OWQ4M2FkNzBhYTg4YmUzIiwidXNlcl9pZCI6IjI3In0.NLDFT31K22rWmo5hyxmclO3J_A_h-UerHS0WtkqmNDc'}, Data={'phone': '3210987654', 'specialty': 'pediatrics'}
+2025-07-30 11:05:30,138 - INFO - Test: Update Doctor Profile
+2025-07-30 11:05:30,140 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 11:05:30,141 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:05:30,141 - INFO - Result: FAIL
+
+2025-07-30 11:05:30,142 - INFO - Logout request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI2LCJpYXQiOjE3NTM4NzM1MjYsImp0aSI6IjEzZDY4YjFkOGM3NzQ5ZjJiNTIyYjcwYmVlZWQxNzI4IiwidXNlcl9pZCI6IjI1In0.4p7cMS3-SQVRRHZ7e7vq3w_JGs22LIEHkE4APYslGiA'}, Data={'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk1OTkyNiwiaWF0IjoxNzUzODczNTI2LCJqdGkiOiI1OGViMGNlMzZiMDE0YjFhODAyYzgzZTRlYmRlZmMyNSIsInVzZXJfaWQiOiIyNSJ9.JBzcZCITUZv_grKOVue8uo1tBUCK4kftoocoJqHve5I'}
+2025-07-30 11:05:30,154 - INFO - Test: Logout Patient
+2025-07-30 11:05:30,159 - INFO - Status Code: 401 (Expected: 205)
+2025-07-30 11:05:30,159 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:05:30,159 - INFO - Result: FAIL
+
+2025-07-30 11:05:30,164 - INFO - Logout request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI2LCJpYXQiOjE3NTM4NzM1MjYsImp0aSI6IjEzZDY4YjFkOGM3NzQ5ZjJiNTIyYjcwYmVlZWQxNzI4IiwidXNlcl9pZCI6IjI1In0.4p7cMS3-SQVRRHZ7e7vq3w_JGs22LIEHkE4APYslGiA'}, Data={'refresh': 'invalid_token'}
+2025-07-30 11:05:30,173 - INFO - Test: Logout with Invalid Token
+2025-07-30 11:05:30,175 - INFO - Status Code: 401 (Expected: 400)
+2025-07-30 11:05:30,175 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:05:30,176 - INFO - Result: FAIL
+
+2025-07-30 11:05:30,176 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI2LCJpYXQiOjE3NTM4NzM1MjYsImp0aSI6IjEzZDY4YjFkOGM3NzQ5ZjJiNTIyYjcwYmVlZWQxNzI4IiwidXNlcl9pZCI6IjI1In0.4p7cMS3-SQVRRHZ7e7vq3w_JGs22LIEHkE4APYslGiA'}
+2025-07-30 11:05:30,180 - INFO - Test: Delete Patient Account
+2025-07-30 11:05:30,181 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 11:05:30,186 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:05:30,186 - INFO - Result: FAIL
+
+2025-07-30 11:05:30,186 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI3LCJpYXQiOjE3NTM4NzM1MjcsImp0aSI6IjJjYzMwOTk2ZDFmZjRiMDBhNTIzYTUyNjI0NzZlMmM0IiwidXNlcl9pZCI6IjI2In0.x4RjW4ZyYdhsBRcZn1Fy8D7f5JndRTznX8FTmoSCgCE'}
+2025-07-30 11:05:30,195 - INFO - Test: Delete Student Account
+2025-07-30 11:05:30,198 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 11:05:30,199 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:05:30,199 - INFO - Result: FAIL
+
+2025-07-30 11:05:30,200 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODczODI5LCJpYXQiOjE3NTM4NzM1MjksImp0aSI6IjE1OGQ3Y2UyOWRhNTRkMjE5OWQ4M2FkNzBhYTg4YmUzIiwidXNlcl9pZCI6IjI3In0.NLDFT31K22rWmo5hyxmclO3J_A_h-UerHS0WtkqmNDc'}
+2025-07-30 11:05:30,209 - INFO - Test: Delete Doctor Account
+2025-07-30 11:05:30,210 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 11:05:30,210 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:05:30,210 - INFO - Result: FAIL
+
+2025-07-30 11:05:30,211 - INFO - Test Summary: 10/21 tests passed.
+2025-07-30 11:50:53,403 - INFO - Database cleared of test users, profiles, and tokens.
+2025-07-30 11:50:53,404 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730115053@example.com', 'fullname': 'John Doe', 'phone': '1234567890', 'password': 'securepassword123', 'user_type': 'patient'}
+2025-07-30 11:50:54,793 - INFO - Test: Register Patient (Valid)
+2025-07-30 11:50:54,793 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 11:50:54,793 - INFO - Response: {'user': {'id': 28, 'email': 'patient_20250730115053@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk2MjY1NCwiaWF0IjoxNzUzODc2MjU0LCJqdGkiOiJhZTFlYmI1Y2ZmNWE0NWYzYWFiZTNmYWRiZTkzZjE4NiIsInVzZXJfaWQiOiIyOCJ9.1pptNeUqF-562xb5YxX1fuqEd9ls_iLYiZBFwl0KtWQ', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU0LCJpYXQiOjE3NTM4NzYyNTQsImp0aSI6ImRmOTliNzI5NWE3YTRiMjM5NmE4YTkxODE4MDk5YTc3IiwidXNlcl9pZCI6IjI4In0.y3lPIht94MK2zzFdc-rhnzzvFDB_rNSZlc4Ex9LTa-g'}
+2025-07-30 11:50:54,794 - INFO - Result: PASS
+
+2025-07-30 11:50:54,794 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730115053@example.com', 'fullname': 'Jane Doe', 'phone': '0987654321', 'password': 'securepassword123', 'user_type': 'patient'}
+2025-07-30 11:50:54,832 - INFO - Test: Register Patient (Duplicate Email)
+2025-07-30 11:50:54,835 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 11:50:54,835 - INFO - Response: {'email': ['Email is already in use.']}
+2025-07-30 11:50:54,835 - INFO - Result: PASS
+
+2025-07-30 11:50:54,835 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'invalid_20250730115053@example.com', 'fullname': 'Invalid User', 'phone': '1122334455', 'password': 'securepassword123', 'user_type': 'invalid'}
+2025-07-30 11:50:54,872 - INFO - Test: Register Patient (Invalid User Type)
+2025-07-30 11:50:54,875 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 11:50:54,877 - INFO - Response: {'user_type': ['"invalid" is not a valid choice.']}
+2025-07-30 11:50:54,878 - INFO - Result: PASS
+
+2025-07-30 11:50:54,878 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'student_20250730115053@example.com', 'fullname': 'Jane Smith', 'phone': '0987654321', 'password': 'securepassword123', 'user_type': 'student'}
+2025-07-30 11:50:56,139 - INFO - Test: Register Student (Valid)
+2025-07-30 11:50:56,140 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 11:50:56,140 - INFO - Response: {'user': {'id': 29, 'email': 'student_20250730115053@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk2MjY1NiwiaWF0IjoxNzUzODc2MjU2LCJqdGkiOiI4ODVkNTYwZTAyOGM0MmUzOGVhYTU2MzAyOGIwNTMzMiIsInVzZXJfaWQiOiIyOSJ9.fmIaDCwik2N1v-3Q5JpJPyOPSCtTlE3Wgfq9K2-nE_4', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU2LCJpYXQiOjE3NTM4NzYyNTYsImp0aSI6IjhhMDRkMDVlOTdjMzRjNDNhZTUwYjcxYWJmMGQxMDRkIiwidXNlcl9pZCI6IjI5In0.CGfExCViaVSv7f8TOTRYQcsdsdSy_YGWJViUsmq0yO4'}
+2025-07-30 11:50:56,141 - INFO - Result: PASS
+
+2025-07-30 11:50:56,141 - INFO - Register request: Headers={'Content-Type': 'application/json'}, Data={'email': 'doctor_20250730115053@example.com', 'fullname': 'Alice Brown', 'phone': '1122334455', 'password': 'securepassword123', 'user_type': 'doctor'}
+2025-07-30 11:50:57,265 - INFO - Test: Register Doctor (Valid)
+2025-07-30 11:50:57,266 - INFO - Status Code: 201 (Expected: 201)
+2025-07-30 11:50:57,266 - INFO - Response: {'user': {'id': 30, 'email': 'doctor_20250730115053@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk2MjY1NywiaWF0IjoxNzUzODc2MjU3LCJqdGkiOiJhNTM2NDZmMjgyNDg0ODMyYjNkYjdmZjIzMjg5YzM0NyIsInVzZXJfaWQiOiIzMCJ9.c3B8hfyYGr0wiNoDE6Dd2tLQc3aq814XKDxZhfJ1slY', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU3LCJpYXQiOjE3NTM4NzYyNTcsImp0aSI6IjQ3MGE4N2EzZWZmYTQ3ZGNiNDljNTViZTRhN2FmMjM3IiwidXNlcl9pZCI6IjMwIn0.j5inM_dJJ90L8GsIAPLyj0M35XGpWVeoWV01Cb6DLNI'}
+2025-07-30 11:50:57,267 - INFO - Result: PASS
+
+2025-07-30 11:50:57,268 - INFO - Login request for patient_20250730115053@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730115053@example.com', 'password': 'securepassword123'}
+2025-07-30 11:50:58,522 - INFO - Test: Login Patient (Valid)
+2025-07-30 11:50:58,523 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 11:50:58,523 - INFO - Response: {'user': {'id': 28, 'email': 'patient_20250730115053@example.com', 'first_name': 'John', 'last_name': 'Doe', 'user_type': 'patient'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk2MjY1OCwiaWF0IjoxNzUzODc2MjU4LCJqdGkiOiIyYzY2NTc3Zjc0ZWU0ODI2ODUyNWI4ODIzYzYyMmNkYyIsInVzZXJfaWQiOiIyOCJ9.Cgyx6v_-JDLvoctMpxohmHp6vWxRUSDj07BKlnk6BIQ', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU4LCJpYXQiOjE3NTM4NzYyNTgsImp0aSI6ImMzZmRjYWViMjcxODQ3MzE5OGI2ZjczYjMyYWUwODYyIiwidXNlcl9pZCI6IjI4In0.pSu5-AQyWWzlxbuxZmRyX49VBCoK5X2ChUMnCRqRJzg'}
+2025-07-30 11:50:58,524 - INFO - Result: PASS
+
+2025-07-30 11:50:58,524 - INFO - Login request for student_20250730115053@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'student_20250730115053@example.com', 'password': 'securepassword123'}
+2025-07-30 11:50:59,730 - INFO - Test: Login Student (Valid)
+2025-07-30 11:50:59,730 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 11:50:59,731 - INFO - Response: {'user': {'id': 29, 'email': 'student_20250730115053@example.com', 'first_name': 'Jane', 'last_name': 'Smith', 'user_type': 'student'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk2MjY1OSwiaWF0IjoxNzUzODc2MjU5LCJqdGkiOiI1MTg1MWM0OGQzNzY0MjY2OWMxZGM2NGI3MmRmMmVhYSIsInVzZXJfaWQiOiIyOSJ9._a8EfYWLghcsvkcWk5NDOY6JiT50leIXUR1qslT4nus', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU5LCJpYXQiOjE3NTM4NzYyNTksImp0aSI6IjliOTlmYjAyNTk1YTQyYTQ5ZjU0YjI5NTk3YzlmZjA4IiwidXNlcl9pZCI6IjI5In0.5r0Up3si_mtEL_La_y1z0ztvpOAYw-dwhs7TlXy_6nc'}
+2025-07-30 11:50:59,731 - INFO - Result: PASS
+
+2025-07-30 11:50:59,732 - INFO - Login request for doctor_20250730115053@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'doctor_20250730115053@example.com', 'password': 'securepassword123'}
+2025-07-30 11:51:00,935 - INFO - Test: Login Doctor (Valid)
+2025-07-30 11:51:00,936 - INFO - Status Code: 200 (Expected: 200)
+2025-07-30 11:51:00,937 - INFO - Response: {'user': {'id': 30, 'email': 'doctor_20250730115053@example.com', 'first_name': 'Alice', 'last_name': 'Brown', 'user_type': 'doctor'}, 'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk2MjY2MCwiaWF0IjoxNzUzODc2MjYwLCJqdGkiOiJkYTRhMmE0ZTNkMzg0NzljOTUzYjQzM2E5ZWJlZWM2YyIsInVzZXJfaWQiOiIzMCJ9.mrYcm-0fQP784ONYA1ft_IsIag4B5xJBIqui7oXqvsc', 'access': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTYwLCJpYXQiOjE3NTM4NzYyNjAsImp0aSI6Ijg0MmVhMjRiYmY1ZDRiMWJhOWQyODZmMzZhNTQ5NzhmIiwidXNlcl9pZCI6IjMwIn0.tykgfS_3bbF2L0z3t2iuCwW1jdOtUVB7VnEB4L4lBNc'}
+2025-07-30 11:51:00,937 - INFO - Result: PASS
+
+2025-07-30 11:51:00,938 - INFO - Login request for nonexistent_20250730115053@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'nonexistent_20250730115053@example.com', 'password': 'securepassword123'}
+2025-07-30 11:51:00,953 - INFO - Test: Login Patient (Invalid Email)
+2025-07-30 11:51:00,953 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 11:51:00,954 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 11:51:00,955 - INFO - Result: PASS
+
+2025-07-30 11:51:00,956 - INFO - Login request for patient_20250730115053@example.com: Headers={'Content-Type': 'application/json'}, Data={'email': 'patient_20250730115053@example.com', 'password': 'wrongpassword'}
+2025-07-30 11:51:02,204 - INFO - Test: Login Patient (Incorrect Password)
+2025-07-30 11:51:02,205 - INFO - Status Code: 400 (Expected: 400)
+2025-07-30 11:51:02,205 - INFO - Response: {'non_field_errors': ['Invalid email or password.']}
+2025-07-30 11:51:02,205 - INFO - Result: PASS
+
+2025-07-30 11:51:02,206 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU4LCJpYXQiOjE3NTM4NzYyNTgsImp0aSI6ImMzZmRjYWViMjcxODQ3MzE5OGI2ZjczYjMyYWUwODYyIiwidXNlcl9pZCI6IjI4In0.pSu5-AQyWWzlxbuxZmRyX49VBCoK5X2ChUMnCRqRJzg'}
+2025-07-30 11:51:02,211 - INFO - Test: Get Patient Profile
+2025-07-30 11:51:02,212 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 11:51:02,213 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:51:02,213 - INFO - Result: FAIL
+
+2025-07-30 11:51:02,214 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU4LCJpYXQiOjE3NTM4NzYyNTgsImp0aSI6ImMzZmRjYWViMjcxODQ3MzE5OGI2ZjczYjMyYWUwODYyIiwidXNlcl9pZCI6IjI4In0.pSu5-AQyWWzlxbuxZmRyX49VBCoK5X2ChUMnCRqRJzg'}, Data={'phone': '9876543210', 'gender': 'male'}
+2025-07-30 11:51:02,232 - INFO - Test: Update Patient Profile
+2025-07-30 11:51:02,233 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 11:51:02,233 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:51:02,233 - INFO - Result: FAIL
+
+2025-07-30 11:51:02,233 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU5LCJpYXQiOjE3NTM4NzYyNTksImp0aSI6IjliOTlmYjAyNTk1YTQyYTQ5ZjU0YjI5NTk3YzlmZjA4IiwidXNlcl9pZCI6IjI5In0.5r0Up3si_mtEL_La_y1z0ztvpOAYw-dwhs7TlXy_6nc'}
+2025-07-30 11:51:02,254 - INFO - Test: Get Student Profile
+2025-07-30 11:51:02,258 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 11:51:02,260 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:51:02,267 - INFO - Result: FAIL
+
+2025-07-30 11:51:02,268 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU5LCJpYXQiOjE3NTM4NzYyNTksImp0aSI6IjliOTlmYjAyNTk1YTQyYTQ5ZjU0YjI5NTk3YzlmZjA4IiwidXNlcl9pZCI6IjI5In0.5r0Up3si_mtEL_La_y1z0ztvpOAYw-dwhs7TlXy_6nc'}, Data={'phone': '5432109876', 'specialty': 'orthodontics'}
+2025-07-30 11:51:02,295 - INFO - Test: Update Student Profile
+2025-07-30 11:51:02,296 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 11:51:02,296 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:51:02,296 - INFO - Result: FAIL
+
+2025-07-30 11:51:02,296 - INFO - Get profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTYwLCJpYXQiOjE3NTM4NzYyNjAsImp0aSI6Ijg0MmVhMjRiYmY1ZDRiMWJhOWQyODZmMzZhNTQ5NzhmIiwidXNlcl9pZCI6IjMwIn0.tykgfS_3bbF2L0z3t2iuCwW1jdOtUVB7VnEB4L4lBNc'}
+2025-07-30 11:51:02,318 - INFO - Test: Get Doctor Profile
+2025-07-30 11:51:02,319 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 11:51:02,325 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:51:02,325 - INFO - Result: FAIL
+
+2025-07-30 11:51:02,325 - INFO - Update profile request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTYwLCJpYXQiOjE3NTM4NzYyNjAsImp0aSI6Ijg0MmVhMjRiYmY1ZDRiMWJhOWQyODZmMzZhNTQ5NzhmIiwidXNlcl9pZCI6IjMwIn0.tykgfS_3bbF2L0z3t2iuCwW1jdOtUVB7VnEB4L4lBNc'}, Data={'phone': '3210987654', 'specialty': 'pediatrics'}
+2025-07-30 11:51:02,351 - INFO - Test: Update Doctor Profile
+2025-07-30 11:51:02,352 - INFO - Status Code: 401 (Expected: 200)
+2025-07-30 11:51:02,354 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:51:02,358 - INFO - Result: FAIL
+
+2025-07-30 11:51:02,358 - INFO - Logout request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU4LCJpYXQiOjE3NTM4NzYyNTgsImp0aSI6ImMzZmRjYWViMjcxODQ3MzE5OGI2ZjczYjMyYWUwODYyIiwidXNlcl9pZCI6IjI4In0.pSu5-AQyWWzlxbuxZmRyX49VBCoK5X2ChUMnCRqRJzg'}, Data={'refresh': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1Mzk2MjY1OCwiaWF0IjoxNzUzODc2MjU4LCJqdGkiOiIyYzY2NTc3Zjc0ZWU0ODI2ODUyNWI4ODIzYzYyMmNkYyIsInVzZXJfaWQiOiIyOCJ9.Cgyx6v_-JDLvoctMpxohmHp6vWxRUSDj07BKlnk6BIQ'}
+2025-07-30 11:51:02,419 - INFO - Test: Logout Patient
+2025-07-30 11:51:02,420 - INFO - Status Code: 401 (Expected: 205)
+2025-07-30 11:51:02,421 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:51:02,421 - INFO - Result: FAIL
+
+2025-07-30 11:51:02,421 - INFO - Logout request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU4LCJpYXQiOjE3NTM4NzYyNTgsImp0aSI6ImMzZmRjYWViMjcxODQ3MzE5OGI2ZjczYjMyYWUwODYyIiwidXNlcl9pZCI6IjI4In0.pSu5-AQyWWzlxbuxZmRyX49VBCoK5X2ChUMnCRqRJzg'}, Data={'refresh': 'invalid_token'}
+2025-07-30 11:51:02,447 - INFO - Test: Logout with Invalid Token
+2025-07-30 11:51:02,447 - INFO - Status Code: 401 (Expected: 400)
+2025-07-30 11:51:02,448 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:51:02,448 - INFO - Result: FAIL
+
+2025-07-30 11:51:02,451 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU4LCJpYXQiOjE3NTM4NzYyNTgsImp0aSI6ImMzZmRjYWViMjcxODQ3MzE5OGI2ZjczYjMyYWUwODYyIiwidXNlcl9pZCI6IjI4In0.pSu5-AQyWWzlxbuxZmRyX49VBCoK5X2ChUMnCRqRJzg'}
+2025-07-30 11:51:02,471 - INFO - Test: Delete Patient Account
+2025-07-30 11:51:02,482 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 11:51:02,483 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:51:02,483 - INFO - Result: FAIL
+
+2025-07-30 11:51:02,484 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTU5LCJpYXQiOjE3NTM4NzYyNTksImp0aSI6IjliOTlmYjAyNTk1YTQyYTQ5ZjU0YjI5NTk3YzlmZjA4IiwidXNlcl9pZCI6IjI5In0.5r0Up3si_mtEL_La_y1z0ztvpOAYw-dwhs7TlXy_6nc'}
+2025-07-30 11:51:02,504 - INFO - Test: Delete Student Account
+2025-07-30 11:51:02,505 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 11:51:02,514 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:51:02,515 - INFO - Result: FAIL
+
+2025-07-30 11:51:02,521 - INFO - Delete account request: Headers={'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUzODc2NTYwLCJpYXQiOjE3NTM4NzYyNjAsImp0aSI6Ijg0MmVhMjRiYmY1ZDRiMWJhOWQyODZmMzZhNTQ5NzhmIiwidXNlcl9pZCI6IjMwIn0.tykgfS_3bbF2L0z3t2iuCwW1jdOtUVB7VnEB4L4lBNc'}
+2025-07-30 11:51:02,558 - INFO - Test: Delete Doctor Account
+2025-07-30 11:51:02,561 - INFO - Status Code: 401 (Expected: 204)
+2025-07-30 11:51:02,561 - INFO - Response: {'detail': 'Authentication credentials were not provided.'}
+2025-07-30 11:51:02,562 - INFO - Result: FAIL
+
+2025-07-30 11:51:02,562 - INFO - Test Summary: 10/21 tests passed.
